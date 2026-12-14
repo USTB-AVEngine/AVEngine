@@ -1,0 +1,1898 @@
+{
+  "format": "avengine_scene_v1",
+  "name": "kujiale_0030_sofa",
+  "renderer": "unreal",
+  "duration_s": 10.0,
+  "fps": 15,
+  "provenance": {
+    "showcase_plan": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/plans/W5_VIS_COV_KJ_0030_a02.json",
+    "showcase_sound_programme": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/W5_COV_KJ_0030__a2r3/SOUND_PROGRAM.json"
+  },
+  "camera": {
+    "eye_m": [
+      2.3,
+      1.6,
+      0.7
+    ],
+    "forward": [
+      -0.9219821056073613,
+      -0.3872324843550917,
+      -0.0
+    ],
+    "hfov_deg": 85.0
+  },
+  "house": {
+    "dataset": "kujiale",
+    "house_id": "kujiale_0030",
+    "recipe": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/wave5_control_20261119/recipe_kujiale_0030_v2.json",
+    "unreal_options": {
+      "daytime_window_boards": [
+        {
+          "id": "day_glass_358_0",
+          "position": [
+            6.949000141143799,
+            1.8000499606132507,
+            -2.574649930000305
+          ],
+          "width": 1.0636999607086182,
+          "height": 1.0636998414993286,
+          "normal": [
+            -1,
+            0.0,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              6.952000141143799,
+              1.2682000398635864,
+              -3.1064999103546143
+            ],
+            "high": [
+              6.988100051879883,
+              2.331899881362915,
+              -2.042799949645996
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5e46872317e93b00018e560b_v2.MI_5e46872317e93b00018e560b_v2",
+            "section": 358,
+            "component": 0,
+            "vertices": 128
+          }
+        },
+        {
+          "id": "day_glass_358_1",
+          "position": [
+            6.949099800109863,
+            1.7999999523162842,
+            -2.5747000575065613
+          ],
+          "width": 1.152000069618225,
+          "height": 1.1519999504089355,
+          "normal": [
+            -1,
+            0.0,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              6.952099800109863,
+              1.2239999771118164,
+              -3.150700092315674
+            ],
+            "high": [
+              6.986999988555908,
+              2.375999927520752,
+              -1.9987000226974487
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5e46872317e93b00018e560b_v2.MI_5e46872317e93b00018e560b_v2",
+            "section": 358,
+            "component": 1,
+            "vertices": 237
+          }
+        },
+        {
+          "id": "day_glass_358_2",
+          "position": [
+            6.9579999656677245,
+            1.8000000715255737,
+            -2.5746999979019165
+          ],
+          "width": 1.2000000476837158,
+          "height": 1.2000000476837158,
+          "normal": [
+            -1,
+            0.0,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              6.960999965667725,
+              1.2000000476837158,
+              -3.1747000217437744
+            ],
+            "high": [
+              6.9903998374938965,
+              2.4000000953674316,
+              -1.9746999740600586
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5e46872317e93b00018e560b_v2.MI_5e46872317e93b00018e560b_v2",
+            "section": 358,
+            "component": 2,
+            "vertices": 160
+          }
+        },
+        {
+          "id": "day_glass_358_3",
+          "position": [
+            7.000699779510498,
+            1.7996999621391296,
+            -2.5749000310897827
+          ],
+          "width": 1.1010000705718994,
+          "height": 1.1009999513626099,
+          "normal": [
+            -1,
+            0.0,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              7.003699779510498,
+              1.2491999864578247,
+              -3.1254000663757324
+            ],
+            "high": [
+              7.026000022888184,
+              2.3501999378204346,
+              -2.024399995803833
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5e46872317e93b00018e560b_v2.MI_5e46872317e93b00018e560b_v2",
+            "section": 358,
+            "component": 3,
+            "vertices": 174
+          }
+        },
+        {
+          "id": "day_glass_358_4",
+          "position": [
+            7.0031001777648925,
+            1.8000000715255737,
+            -2.5746999979019165
+          ],
+          "width": 1.2000000476837158,
+          "height": 1.2000000476837158,
+          "normal": [
+            -1,
+            0.0,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              7.006100177764893,
+              1.2000000476837158,
+              -3.1747000217437744
+            ],
+            "high": [
+              7.026000022888184,
+              2.4000000953674316,
+              -1.9746999740600586
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5e46872317e93b00018e560b_v2.MI_5e46872317e93b00018e560b_v2",
+            "section": 358,
+            "component": 4,
+            "vertices": 128
+          }
+        },
+        {
+          "id": "day_glass_359_0",
+          "position": [
+            6.983000061035156,
+            1.800000011920929,
+            -2.5746999382972717
+          ],
+          "width": 1.1899999380111694,
+          "height": 1.1899999380111694,
+          "normal": [
+            -1,
+            0.0,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              6.986000061035156,
+              1.2050000429153442,
+              -3.1696999073028564
+            ],
+            "high": [
+              7.010000228881836,
+              2.3949999809265137,
+              -1.979699969291687
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5cf66651c3f6260001f6f0c9_v2.MI_5cf66651c3f6260001f6f0c9_v2",
+            "section": 359,
+            "component": 0,
+            "vertices": 104
+          }
+        },
+        {
+          "id": "day_glass_360_0",
+          "position": [
+            6.979999801635742,
+            1.7986499667167664,
+            -2.5760499238967896
+          ],
+          "width": 1.1147000789642334,
+          "height": 1.1146999597549438,
+          "normal": [
+            -1,
+            0.0,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              6.982999801635742,
+              1.2412999868392944,
+              -3.1333999633789062
+            ],
+            "high": [
+              7.006999969482422,
+              2.3559999465942383,
+              -2.018699884414673
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5dd394c417e93b0001048556_v2.MI_5dd394c417e93b0001048556_v2",
+            "section": 360,
+            "component": 0,
+            "vertices": 126
+          }
+        },
+        {
+          "id": "day_glass_360_1",
+          "position": [
+            6.98090007019043,
+            1.800000011920929,
+            -2.5746999979019165
+          ],
+          "width": 1.0382001399993896,
+          "height": 1.0379999876022339,
+          "normal": [
+            -1,
+            0.0,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              6.98390007019043,
+              1.281000018119812,
+              -3.0938000679016113
+            ],
+            "high": [
+              7.02209997177124,
+              2.319000005722046,
+              -2.0555999279022217
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5dd394c417e93b0001048556_v2.MI_5dd394c417e93b0001048556_v2",
+            "section": 360,
+            "component": 1,
+            "vertices": 128
+          }
+        },
+        {
+          "id": "day_glass_362_0",
+          "position": [
+            6.99099995803833,
+            1.7999999523162842,
+            -2.574700117111206
+          ],
+          "width": 1.0460000038146973,
+          "height": 1.0460000038146973,
+          "normal": [
+            -1,
+            0.0,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              6.99399995803833,
+              1.2769999504089355,
+              -3.0977001190185547
+            ],
+            "high": [
+              7.01800012588501,
+              2.322999954223633,
+              -2.0517001152038574
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_59fb24e65c26a05d18b67384_v23.MI_59fb24e65c26a05d18b67384_v23",
+            "section": 362,
+            "component": 0,
+            "vertices": 8
+          }
+        },
+        {
+          "id": "day_glass_365_0",
+          "position": [
+            -4.168700000762939,
+            1.5000000596046448,
+            -4.006449937820435
+          ],
+          "width": 0.5774998664855957,
+          "height": 1.0100001096725464,
+          "normal": [
+            1,
+            0.0,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              -4.199699878692627,
+              0.9950000047683716,
+              -4.295199871063232
+            ],
+            "high": [
+              -4.1717000007629395,
+              2.005000114440918,
+              -3.7177000045776367
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_59fb24e65c26a05d18b67384_v23.MI_59fb24e65c26a05d18b67384_v23",
+            "section": 365,
+            "component": 0,
+            "vertices": 8
+          }
+        },
+        {
+          "id": "day_glass_365_1",
+          "position": [
+            -4.168700000762939,
+            1.5000000596046448,
+            -3.273949980735779
+          ],
+          "width": 0.5775001049041748,
+          "height": 1.0100001096725464,
+          "normal": [
+            1,
+            0.0,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              -4.199699878692627,
+              0.9950000047683716,
+              -3.562700033187866
+            ],
+            "high": [
+              -4.1717000007629395,
+              2.005000114440918,
+              -2.9851999282836914
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_59fb24e65c26a05d18b67384_v23.MI_59fb24e65c26a05d18b67384_v23",
+            "section": 365,
+            "component": 1,
+            "vertices": 8
+          }
+        },
+        {
+          "id": "day_glass_370_0",
+          "position": [
+            0.688200056552887,
+            1.5500000417232513,
+            2.6759000034332274
+          ],
+          "width": 2.8000000715255737,
+          "height": 1.7000001072883606,
+          "normal": [
+            0.0,
+            -1,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              -0.7117999792098999,
+              0.699999988079071,
+              2.6789000034332275
+            ],
+            "high": [
+              2.088200092315674,
+              2.4000000953674316,
+              2.708199977874756
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5e46872317e93b00018e560b_v2.MI_5e46872317e93b00018e560b_v2",
+            "section": 370,
+            "component": 0,
+            "vertices": 128
+          }
+        },
+        {
+          "id": "day_glass_370_1",
+          "position": [
+            0.688200056552887,
+            1.5500000417232513,
+            2.7209000797271727
+          ],
+          "width": 2.8000000715255737,
+          "height": 1.7000001072883606,
+          "normal": [
+            0.0,
+            -1,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              -0.7117999792098999,
+              0.699999988079071,
+              2.723900079727173
+            ],
+            "high": [
+              2.088200092315674,
+              2.4000000953674316,
+              2.7439000606536865
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5e46872317e93b00018e560b_v2.MI_5e46872317e93b00018e560b_v2",
+            "section": 370,
+            "component": 1,
+            "vertices": 128
+          }
+        },
+        {
+          "id": "day_glass_370_2",
+          "position": [
+            -0.40924999862909317,
+            1.5499999821186066,
+            2.6759000034332274
+          ],
+          "width": 0.5448999851942062,
+          "height": 1.6398000121116638,
+          "normal": [
+            0.0,
+            -1,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              -0.6816999912261963,
+              0.7300999760627747,
+              2.6789000034332275
+            ],
+            "high": [
+              -0.13680000603199005,
+              2.3698999881744385,
+              2.705899953842163
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5e46872317e93b00018e560b_v2.MI_5e46872317e93b00018e560b_v2",
+            "section": 370,
+            "component": 2,
+            "vertices": 128
+          }
+        },
+        {
+          "id": "day_glass_370_5",
+          "position": [
+            0.17870000004768372,
+            1.5499999523162842,
+            2.6668999404907225
+          ],
+          "width": 0.5830000042915344,
+          "height": 1.6519999504089355,
+          "normal": [
+            0.0,
+            -1,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              -0.1128000020980835,
+              0.7239999771118164,
+              2.6698999404907227
+            ],
+            "high": [
+              0.4702000021934509,
+              2.375999927520752,
+              2.7047998905181885
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5e46872317e93b00018e560b_v2.MI_5e46872317e93b00018e560b_v2",
+            "section": 370,
+            "component": 5,
+            "vertices": 253
+          }
+        },
+        {
+          "id": "day_glass_370_6",
+          "position": [
+            0.1790500059723854,
+            1.5496500134468079,
+            2.7184999198913573
+          ],
+          "width": 0.5321000069379807,
+          "height": 1.6009000539779663,
+          "normal": [
+            0.0,
+            -1,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              -0.08699999749660492,
+              0.7491999864578247,
+              2.7214999198913574
+            ],
+            "high": [
+              0.44510000944137573,
+              2.350100040435791,
+              2.7439000606536865
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5e46872317e93b00018e560b_v2.MI_5e46872317e93b00018e560b_v2",
+            "section": 370,
+            "component": 6,
+            "vertices": 185
+          }
+        },
+        {
+          "id": "day_glass_370_7",
+          "position": [
+            0.17869999259710312,
+            1.5500499308109283,
+            2.6668999404907225
+          ],
+          "width": 0.49479998648166656,
+          "height": 1.5636999011039734,
+          "normal": [
+            0.0,
+            -1,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              -0.06870000064373016,
+              0.7681999802589417,
+              2.6698999404907227
+            ],
+            "high": [
+              0.4260999858379364,
+              2.331899881362915,
+              2.7060999870300293
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5e46872317e93b00018e560b_v2.MI_5e46872317e93b00018e560b_v2",
+            "section": 370,
+            "component": 7,
+            "vertices": 128
+          }
+        },
+        {
+          "id": "day_glass_370_10",
+          "position": [
+            0.7797000110149384,
+            1.5499999523162842,
+            2.6668999404907225
+          ],
+          "width": 0.5830000042915344,
+          "height": 1.6519999504089355,
+          "normal": [
+            0.0,
+            -1,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              0.48820000886917114,
+              0.7239999771118164,
+              2.6698999404907227
+            ],
+            "high": [
+              1.0712000131607056,
+              2.375999927520752,
+              2.7047998905181885
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5e46872317e93b00018e560b_v2.MI_5e46872317e93b00018e560b_v2",
+            "section": 370,
+            "component": 10,
+            "vertices": 257
+          }
+        },
+        {
+          "id": "day_glass_370_11",
+          "position": [
+            0.7800500094890594,
+            1.5496500134468079,
+            2.7184999198913573
+          ],
+          "width": 0.5318999886512756,
+          "height": 1.6009000539779663,
+          "normal": [
+            0.0,
+            -1,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              0.5141000151634216,
+              0.7491999864578247,
+              2.7214999198913574
+            ],
+            "high": [
+              1.0460000038146973,
+              2.350100040435791,
+              2.7439000606536865
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5e46872317e93b00018e560b_v2.MI_5e46872317e93b00018e560b_v2",
+            "section": 370,
+            "component": 11,
+            "vertices": 192
+          }
+        },
+        {
+          "id": "day_glass_370_12",
+          "position": [
+            0.779699981212616,
+            1.550199955701828,
+            2.6668999404907225
+          ],
+          "width": 0.49479997158050537,
+          "height": 1.5637999176979065,
+          "normal": [
+            0.0,
+            -1,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              0.5322999954223633,
+              0.7682999968528748,
+              2.6698999404907227
+            ],
+            "high": [
+              1.0270999670028687,
+              2.3320999145507812,
+              2.7060999870300293
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5e46872317e93b00018e560b_v2.MI_5e46872317e93b00018e560b_v2",
+            "section": 370,
+            "component": 12,
+            "vertices": 128
+          }
+        },
+        {
+          "id": "day_glass_370_15",
+          "position": [
+            1.5767499804496765,
+            1.5499999821186066,
+            2.6759000034332274
+          ],
+          "width": 0.9627000093460083,
+          "height": 1.6398000121116638,
+          "normal": [
+            0.0,
+            -1,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              1.0953999757766724,
+              0.7300999760627747,
+              2.6789000034332275
+            ],
+            "high": [
+              2.0580999851226807,
+              2.3698999881744385,
+              2.705899953842163
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5e46872317e93b00018e560b_v2.MI_5e46872317e93b00018e560b_v2",
+            "section": 370,
+            "component": 15,
+            "vertices": 128
+          }
+        },
+        {
+          "id": "day_glass_372_0",
+          "position": [
+            0.6881999969482422,
+            1.5499999821186066,
+            2.700900098800659
+          ],
+          "width": 2.7899999618530273,
+          "height": 1.6899999976158142,
+          "normal": [
+            0.0,
+            -1,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              -0.7067999839782715,
+              0.7049999833106995,
+              2.703900098800659
+            ],
+            "high": [
+              2.083199977874756,
+              2.3949999809265137,
+              2.7279000282287598
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5cf66651c3f6260001f6f0c9_v2.MI_5cf66651c3f6260001f6f0c9_v2",
+            "section": 372,
+            "component": 0,
+            "vertices": 104
+          }
+        },
+        {
+          "id": "day_glass_372_1",
+          "position": [
+            -0.4092499911785126,
+            1.5501499772071838,
+            2.6988001079559325
+          ],
+          "width": 0.5310999751091003,
+          "height": 1.626099944114685,
+          "normal": [
+            0.0,
+            -1,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              -0.6747999787330627,
+              0.7371000051498413,
+              2.7018001079559326
+            ],
+            "high": [
+              -0.1437000036239624,
+              2.3631999492645264,
+              2.740000009536743
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5cf66651c3f6260001f6f0c9_v2.MI_5cf66651c3f6260001f6f0c9_v2",
+            "section": 372,
+            "component": 1,
+            "vertices": 143
+          }
+        },
+        {
+          "id": "day_glass_372_2",
+          "position": [
+            1.5767500400543213,
+            1.5499999523162842,
+            2.6988001079559325
+          ],
+          "width": 0.9491000175476074,
+          "height": 1.625999927520752,
+          "normal": [
+            0.0,
+            -1,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              1.1022000312805176,
+              0.7369999885559082,
+              2.7018001079559326
+            ],
+            "high": [
+              2.051300048828125,
+              2.36299991607666,
+              2.740000009536743
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5cf66651c3f6260001f6f0c9_v2.MI_5cf66651c3f6260001f6f0c9_v2",
+            "section": 372,
+            "component": 2,
+            "vertices": 128
+          }
+        },
+        {
+          "id": "day_glass_373_0",
+          "position": [
+            -0.40929999202489853,
+            1.5499999523162842,
+            2.710900089263916
+          ],
+          "width": 0.5309999734163284,
+          "height": 1.625999927520752,
+          "normal": [
+            0.0,
+            -1,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              -0.6747999787330627,
+              0.7369999885559082,
+              2.713900089263916
+            ],
+            "high": [
+              -0.14380000531673431,
+              2.36299991607666,
+              2.7379000186920166
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_59fb24e65c26a05d18b67384_v23.MI_59fb24e65c26a05d18b67384_v23",
+            "section": 373,
+            "component": 0,
+            "vertices": 8
+          }
+        },
+        {
+          "id": "day_glass_373_1",
+          "position": [
+            0.17870000004768372,
+            1.5499999821186066,
+            2.708899995803833
+          ],
+          "width": 0.47699999809265137,
+          "height": 1.5459999442100525,
+          "normal": [
+            0.0,
+            -1,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              -0.05979999899864197,
+              0.7770000100135803,
+              2.711899995803833
+            ],
+            "high": [
+              0.4171999990940094,
+              2.322999954223633,
+              2.7358999252319336
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_59fb24e65c26a05d18b67384_v23.MI_59fb24e65c26a05d18b67384_v23",
+            "section": 373,
+            "component": 1,
+            "vertices": 8
+          }
+        },
+        {
+          "id": "day_glass_373_2",
+          "position": [
+            0.7797000110149384,
+            1.5499999821186066,
+            2.708899995803833
+          ],
+          "width": 0.47700005769729614,
+          "height": 1.5459999442100525,
+          "normal": [
+            0.0,
+            -1,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              0.5411999821662903,
+              0.7770000100135803,
+              2.711899995803833
+            ],
+            "high": [
+              1.0182000398635864,
+              2.322999954223633,
+              2.7358999252319336
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_59fb24e65c26a05d18b67384_v23.MI_59fb24e65c26a05d18b67384_v23",
+            "section": 373,
+            "component": 2,
+            "vertices": 8
+          }
+        },
+        {
+          "id": "day_glass_373_3",
+          "position": [
+            1.57669997215271,
+            1.5499999523162842,
+            2.710900089263916
+          ],
+          "width": 0.9489998817443848,
+          "height": 1.619999885559082,
+          "normal": [
+            0.0,
+            -1,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              1.1022000312805176,
+              0.7400000095367432,
+              2.713900089263916
+            ],
+            "high": [
+              2.0511999130249023,
+              2.359999895095825,
+              2.7379000186920166
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_59fb24e65c26a05d18b67384_v23.MI_59fb24e65c26a05d18b67384_v23",
+            "section": 373,
+            "component": 3,
+            "vertices": 8
+          }
+        },
+        {
+          "id": "day_glass_374_0",
+          "position": [
+            0.18004999682307243,
+            1.5486499667167664,
+            2.6977999420166014
+          ],
+          "width": 0.5456999912858009,
+          "height": 1.6146999597549438,
+          "normal": [
+            0.0,
+            -1,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              -0.09279999881982803,
+              0.7412999868392944,
+              2.7007999420166016
+            ],
+            "high": [
+              0.4528999924659729,
+              2.3559999465942383,
+              2.724900007247925
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5dd394c417e93b0001048556_v2.MI_5dd394c417e93b0001048556_v2",
+            "section": 374,
+            "component": 0,
+            "vertices": 126
+          }
+        },
+        {
+          "id": "day_glass_374_1",
+          "position": [
+            0.17875000461935997,
+            1.5501500070095062,
+            2.6988001079559325
+          ],
+          "width": 0.4691000059247017,
+          "height": 1.5381000638008118,
+          "normal": [
+            0.0,
+            -1,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              -0.055799998342990875,
+              0.7810999751091003,
+              2.7018001079559326
+            ],
+            "high": [
+              0.4133000075817108,
+              2.319200038909912,
+              2.740000009536743
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5dd394c417e93b0001048556_v2.MI_5dd394c417e93b0001048556_v2",
+            "section": 374,
+            "component": 1,
+            "vertices": 148
+          }
+        },
+        {
+          "id": "day_glass_374_2",
+          "position": [
+            0.7809999883174896,
+            1.548699975013733,
+            2.6977999420166014
+          ],
+          "width": 0.5455999970436096,
+          "height": 1.6145999431610107,
+          "normal": [
+            0.0,
+            -1,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              0.5081999897956848,
+              0.7414000034332275,
+              2.7007999420166016
+            ],
+            "high": [
+              1.0537999868392944,
+              2.3559999465942383,
+              2.724900007247925
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5dd394c417e93b0001048556_v2.MI_5dd394c417e93b0001048556_v2",
+            "section": 374,
+            "component": 2,
+            "vertices": 126
+          }
+        },
+        {
+          "id": "day_glass_374_3",
+          "position": [
+            0.7797499895095825,
+            1.550100028514862,
+            2.6988001079559325
+          ],
+          "width": 0.4690999984741211,
+          "height": 1.5382000207901,
+          "normal": [
+            0.0,
+            -1,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              0.545199990272522,
+              0.781000018119812,
+              2.7018001079559326
+            ],
+            "high": [
+              1.014299988746643,
+              2.319200038909912,
+              2.740000009536743
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5dd394c417e93b0001048556_v2.MI_5dd394c417e93b0001048556_v2",
+            "section": 374,
+            "component": 3,
+            "vertices": 146
+          }
+        },
+        {
+          "id": "day_glass_378_1",
+          "position": [
+            3.9919501543045044,
+            1.5000000596046448,
+            3.197900077819824
+          ],
+          "width": 0.5775001049041748,
+          "height": 1.0100001096725464,
+          "normal": [
+            0.0,
+            -1,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              3.703200101852417,
+              0.9950000047683716,
+              3.200900077819824
+            ],
+            "high": [
+              4.280700206756592,
+              2.005000114440918,
+              3.2288999557495117
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_59fb24e65c26a05d18b67384_v23.MI_59fb24e65c26a05d18b67384_v23",
+            "section": 378,
+            "component": 1,
+            "vertices": 8
+          }
+        },
+        {
+          "id": "day_glass_378_2",
+          "position": [
+            4.724449872970581,
+            1.5000000596046448,
+            3.197900077819824
+          ],
+          "width": 0.5774998664855957,
+          "height": 1.0100001096725464,
+          "normal": [
+            0.0,
+            -1,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              4.435699939727783,
+              0.9950000047683716,
+              3.200900077819824
+            ],
+            "high": [
+              5.013199806213379,
+              2.005000114440918,
+              3.2288999557495117
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_59fb24e65c26a05d18b67384_v23.MI_59fb24e65c26a05d18b67384_v23",
+            "section": 378,
+            "component": 2,
+            "vertices": 8
+          }
+        },
+        {
+          "id": "day_glass_383_0",
+          "position": [
+            6.898999950408935,
+            1.5235000252723694,
+            -3.8492000102996826
+          ],
+          "width": 0.5630002021789551,
+          "height": 1.2010000944137573,
+          "normal": [
+            -1,
+            0.0,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              6.9019999504089355,
+              0.9229999780654907,
+              -4.13070011138916
+            ],
+            "high": [
+              6.917799949645996,
+              2.124000072479248,
+              -3.567699909210205
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5e46872317e93b00018e560b_v2.MI_5e46872317e93b00018e560b_v2",
+            "section": 383,
+            "component": 0,
+            "vertices": 68
+          }
+        },
+        {
+          "id": "day_glass_383_3",
+          "position": [
+            6.9030001373291014,
+            1.6500000357627869,
+            -4.144699931144714
+          ],
+          "width": 1.2000000476837158,
+          "height": 1.5000001192092896,
+          "normal": [
+            -1,
+            0.0,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              6.906000137329102,
+              0.8999999761581421,
+              -4.744699954986572
+            ],
+            "high": [
+              6.935400009155273,
+              2.4000000953674316,
+              -3.5446999073028564
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5e46872317e93b00018e560b_v2.MI_5e46872317e93b00018e560b_v2",
+            "section": 383,
+            "component": 3,
+            "vertices": 160
+          }
+        },
+        {
+          "id": "day_glass_383_4",
+          "position": [
+            6.935000202178955,
+            1.5236999690532684,
+            -3.8493999242782593
+          ],
+          "width": 0.532599687576294,
+          "height": 1.1705999970436096,
+          "normal": [
+            -1,
+            0.0,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              6.938000202178955,
+              0.9383999705314636,
+              -4.115699768066406
+            ],
+            "high": [
+              6.974299907684326,
+              2.1089999675750732,
+              -3.5831000804901123
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5e46872317e93b00018e560b_v2.MI_5e46872317e93b00018e560b_v2",
+            "section": 383,
+            "component": 4,
+            "vertices": 167
+          }
+        },
+        {
+          "id": "day_glass_383_5",
+          "position": [
+            6.940999767303467,
+            1.6499499380588531,
+            -4.4337499141693115
+          ],
+          "width": 0.5220999717712402,
+          "height": 1.4000999331474304,
+          "normal": [
+            -1,
+            0.0,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              6.943999767303467,
+              0.9498999714851379,
+              -4.694799900054932
+            ],
+            "high": [
+              6.9710001945495605,
+              2.3499999046325684,
+              -4.172699928283691
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5e46872317e93b00018e560b_v2.MI_5e46872317e93b00018e560b_v2",
+            "section": 383,
+            "component": 5,
+            "vertices": 128
+          }
+        },
+        {
+          "id": "day_glass_383_9",
+          "position": [
+            6.948099872589111,
+            1.6500000357627869,
+            -4.144699931144714
+          ],
+          "width": 1.2000000476837158,
+          "height": 1.5000001192092896,
+          "normal": [
+            -1,
+            0.0,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              6.951099872589111,
+              0.8999999761581421,
+              -4.744699954986572
+            ],
+            "high": [
+              6.9710001945495605,
+              2.4000000953674316,
+              -3.5446999073028564
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5e46872317e93b00018e560b_v2.MI_5e46872317e93b00018e560b_v2",
+            "section": 383,
+            "component": 9,
+            "vertices": 128
+          }
+        },
+        {
+          "id": "day_glass_385_0",
+          "position": [
+            6.906900188446045,
+            1.6500499546527863,
+            -4.435699939727783
+          ],
+          "width": 0.5679998397827148,
+          "height": 1.4560999274253845,
+          "normal": [
+            -1,
+            0.0,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              6.909900188446045,
+              0.921999990940094,
+              -4.719699859619141
+            ],
+            "high": [
+              6.9481000900268555,
+              2.3780999183654785,
+              -4.151700019836426
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5cf66651c3f6260001f6f0c9_v2.MI_5cf66651c3f6260001f6f0c9_v2",
+            "section": 385,
+            "component": 0,
+            "vertices": 138
+          }
+        },
+        {
+          "id": "day_glass_385_2",
+          "position": [
+            6.928000232696533,
+            1.649999976158142,
+            -4.134700059890747
+          ],
+          "width": 1.190000057220459,
+          "height": 1.4900000095367432,
+          "normal": [
+            -1,
+            0.0,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              6.931000232696533,
+              0.9049999713897705,
+              -4.729700088500977
+            ],
+            "high": [
+              6.954999923706055,
+              2.3949999809265137,
+              -3.5397000312805176
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5cf66651c3f6260001f6f0c9_v2.MI_5cf66651c3f6260001f6f0c9_v2",
+            "section": 385,
+            "component": 2,
+            "vertices": 104
+          }
+        },
+        {
+          "id": "day_glass_386_0",
+          "position": [
+            6.9030001373291014,
+            1.5089999437332153,
+            -3.8496999740600586
+          ],
+          "width": 0.4479999542236328,
+          "height": 1.1159999370574951,
+          "normal": [
+            -1,
+            0.0,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              6.906000137329102,
+              0.9509999752044678,
+              -4.073699951171875
+            ],
+            "high": [
+              6.942599773406982,
+              2.066999912261963,
+              -3.625699996948242
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5dd394c417e93b0001048556_v2.MI_5dd394c417e93b0001048556_v2",
+            "section": 386,
+            "component": 0,
+            "vertices": 60
+          }
+        },
+        {
+          "id": "day_glass_386_1",
+          "position": [
+            6.912900230407715,
+            1.524099975824356,
+            -3.8496999740600586
+          ],
+          "width": 0.4479999542236328,
+          "height": 1.086199939250946,
+          "normal": [
+            -1,
+            0.0,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              6.915900230407715,
+              0.9810000061988831,
+              -4.073699951171875
+            ],
+            "high": [
+              6.954100131988525,
+              2.067199945449829,
+              -3.625699996948242
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5dd394c417e93b0001048556_v2.MI_5dd394c417e93b0001048556_v2",
+            "section": 386,
+            "component": 1,
+            "vertices": 149
+          }
+        },
+        {
+          "id": "day_glass_386_2",
+          "position": [
+            6.915000221252441,
+            1.5240000486373901,
+            -3.849650025367737
+          ],
+          "width": 0.5621001720428467,
+          "height": 1.2000000476837158,
+          "normal": [
+            -1,
+            0.0,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              6.918000221252441,
+              0.9240000247955322,
+              -4.13070011138916
+            ],
+            "high": [
+              6.938300132751465,
+              2.124000072479248,
+              -3.5685999393463135
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_5dd394c417e93b0001048556_v2.MI_5dd394c417e93b0001048556_v2",
+            "section": 386,
+            "component": 2,
+            "vertices": 128
+          }
+        },
+        {
+          "id": "day_glass_387_0",
+          "position": [
+            6.906999847412109,
+            1.5190000534057617,
+            -3.8496999740600586
+          ],
+          "width": 0.43599987030029297,
+          "height": 1.0840001106262207,
+          "normal": [
+            -1,
+            0.0,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              6.909999847412109,
+              0.9769999980926514,
+              -4.067699909210205
+            ],
+            "high": [
+              6.934000015258789,
+              2.061000108718872,
+              -3.631700038909912
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_59fb24e65c26a05d18b67384_v23.MI_59fb24e65c26a05d18b67384_v23",
+            "section": 387,
+            "component": 0,
+            "vertices": 8
+          }
+        },
+        {
+          "id": "day_glass_387_1",
+          "position": [
+            6.912999889373779,
+            1.6499999463558197,
+            -4.435700178146362
+          ],
+          "width": 0.5580000877380371,
+          "height": 1.4459999203681946,
+          "normal": [
+            -1,
+            0.0,
+            0.0
+          ],
+          "brightness": 256.0,
+          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "source_glazing": {
+            "low": [
+              6.915999889373779,
+              0.9269999861717224,
+              -4.714700222015381
+            ],
+            "high": [
+              6.940000057220459,
+              2.372999906539917,
+              -4.156700134277344
+            ],
+            "material_path": "/Game/AVEngine/V7Kujiale20261003/ImportedNativeV6/kujiale_0030/source_world_baked/Root/Meshes/other/window_0000/Looks/MI_59fb24e65c26a05d18b67384_v23.MI_59fb24e65c26a05d18b67384_v23",
+            "section": 387,
+            "component": 1,
+            "vertices": 8
+          }
+        }
+      ],
+      "render_profile": {
+        "name": "FXAA; deterministic temporal random sequences; no temporal histories",
+        "warmup_frames": 180,
+        "internal_frames": 4,
+        "reset_camera_history_each_output": false,
+        "console_commands": [
+          "r.AntiAliasingMethod 1",
+          "r.Test.FreezeTemporalSequences 1",
+          "r.Test.FreezeTemporalHistories 0"
+        ]
+      },
+      "fixed_ev100": 9.0,
+      "capture_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149
+      ],
+      "stabilize_sbe": true,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "entities": [
+    {
+      "id": "resident",
+      "kind": "human",
+      "body": "v7_male_adult_06",
+      "clothing_color": "white",
+      "action": "sit",
+      "position_m": [
+        -0.3,
+        0.0,
+        0.95
+      ],
+      "seat_center_m": [
+        -0.3,
+        0.0,
+        0.95
+      ],
+      "face_target_m": [
+        2.3,
+        1.1,
+        0.2
+      ],
+      "phase_offset_s": 2.2,
+      "options": {
+        "baked_motion": false,
+        "lively": false
+      }
+    },
+    {
+      "id": "visitor",
+      "kind": "human",
+      "body": "v7_male_adult_20",
+      "clothing_color": "red",
+      "action": "sit",
+      "position_m": [
+        -0.3,
+        0.0,
+        -0.5
+      ],
+      "seat_center_m": [
+        -0.3,
+        0.0,
+        -0.5
+      ],
+      "face_target_m": [
+        2.3,
+        1.1,
+        0.5
+      ],
+      "phase_offset_s": 5.2,
+      "options": {
+        "baked_motion": false,
+        "lively": false
+      }
+    },
+    {
+      "id": "dog",
+      "kind": "animal",
+      "asset_id": "generated_labrador_yellow_medium_standard_adult_research_v1",
+      "position_m": [
+        0.23,
+        0.004,
+        1.8
+      ],
+      "scale": 1.0,
+      "yaw_deg": 0.0,
+      "object_type": "dog",
+      "color": "brown",
+      "options": {
+        "support_measurement": {
+          "source": "unchanged native LOD0 triangles",
+          "point_m": [
+            0.8,
+            0.0,
+            -1.0
+          ],
+          "expected_surface_m": 0.0
+        }
+      }
+    },
+    {
+      "id": "smart_speaker",
+      "kind": "object",
+      "asset_id": "generated_smart_speaker_fabric_wrapped_cylinder_sandstone_research_v1",
+      "position_m": [
+        1.0,
+        0.41105427338535716,
+        -0.4
+      ],
+      "scale": 1.35,
+      "yaw_deg": 0.0,
+      "object_type": "smart_speaker",
+      "color": "gray",
+      "options": {
+        "support_measurement": {
+          "source": "unchanged native LOD0 triangles",
+          "point_m": [
+            1.0,
+            0.40705427338535716,
+            -0.4
+          ],
+          "expected_surface_m": 0.407
+        }
+      }
+    },
+    {
+      "id": "alarm_clock",
+      "kind": "object",
+      "asset_id": "generated_alarm_clock_digital_cube_black_research_v2",
+      "position_m": [
+        1.0,
+        0.4110540965250639,
+        0.42
+      ],
+      "scale": 1.4,
+      "yaw_deg": 0.0,
+      "object_type": "alarm_clock",
+      "color": "black",
+      "options": {
+        "support_measurement": {
+          "source": "unchanged native LOD0 triangles",
+          "point_m": [
+            1.0,
+            0.4070540965250639,
+            0.42
+          ],
+          "expected_surface_m": 0.407
+        }
+      }
+    },
+    {
+      "id": "offscreen_visitor",
+      "kind": "point",
+      "position_m": [
+        2.3,
+        1.4500000000000002,
+        -0.3500000000000001
+      ],
+      "note": "the offscreen man"
+    }
+  ],
+  "visibility_targets": [
+    "resident",
+    "visitor"
+  ],
+  "sounds": [
+    {
+      "id": "resident_0",
+      "source_entity": "resident",
+      "file": "/data/jzy/tmp/claude_hardbank_20260923/v7_families_20261004/round5_20261004/natural_batch_ready/audio/authored_natural_speech/daily_kitchen_instruction_garden_gate__role_1.wav",
+      "start_s": 0.35,
+      "duration_s": 2.76,
+      "gain": 0.32,
+      "class": "speech_playback",
+      "asset_id": "daily_kitchen_instruction_garden_gate__role_1",
+      "transcript": "Please clean the garden tools."
+    },
+    {
+      "id": "visitor_1",
+      "source_entity": "visitor",
+      "file": "/data/jzy/tmp/claude_hardbank_20260923/v7_families_20261004/round5_20261004/natural_batch_ready/audio/authored_natural_speech/daily_kitchen_instruction_breakfast_kitchen__role_2.wav",
+      "start_s": 4.1,
+      "duration_s": 3.04,
+      "gain": 0.32,
+      "class": "speech_playback",
+      "asset_id": "daily_kitchen_instruction_breakfast_kitchen__role_2",
+      "transcript": "Please slice the tomatoes."
+    },
+    {
+      "id": "offscreen_visitor_2",
+      "source_entity": "offscreen_visitor",
+      "file": "/data/jzy/tmp/claude_hardbank_20260923/v7_families_20261004/round5_20261004/natural_batch_ready/audio/authored_natural_speech/daily_request_item_home_living_room__role_3.wav",
+      "start_s": 5.85,
+      "duration_s": 2.04,
+      "gain": 0.28,
+      "class": "speech_playback",
+      "asset_id": "daily_request_item_home_living_room__role_3",
+      "transcript": "Please bring me a serving tray."
+    }
+  ]
+}

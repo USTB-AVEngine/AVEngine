@@ -1,0 +1,21 @@
+{
+  "_comment": "Shared read-only inputs on the 48g server. Override any entry with the environment variable SCENE_RENDER_PATHS=<your json> (same keys).",
+  "habitat_runtime_prefix": "/data/avengine_external/runtime-prefixes/avengine-habitat-object-id-732f264-20260824T1041Z",
+  "magnum_python_site": "/data/avengine_external/runtime-prefixes/magnum-python-cp312-45811bb-20260820T1845Z/lib/python3.12/site-packages",
+  "mp3d_root": "/data/avengine_external/datasets/mp3d_example_scene_1.1",
+  "rlr_sdk_root": "/data/avengine_external/rlr-sdk/RLRAudioPropagationPkg",
+  "spear_python_sdk": "/data/avengine_external/spear-host-sdk/avengine-spear-ext-cp312-8a36d4d-20260821T0030Z",
+  "binaural_decoder_npy": "/data/jzy/code/baseline-hearyouare-v7half-20261021/assets/foa_binaural_decoder_32k.npy",
+  "asset_library_root": "/data/jzy/analysis_20261030/demo_all8_20261030",
+  "speech_batch_root": "/data/jzy/tmp/claude_hardbank_20260923/v7_families_20261004/round5_20261004/natural_batch_ready",
+  "ue_pose_references": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/wave5_control_20261119/pose_references",
+  "ue_editor": "/data/UE_5.5/Engine/Binaries/Linux/UnrealEditor",
+  "ue_project_template": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/ue/ue_v1/runtime/SpearSim",
+  "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+  "sound_library_root": "/data/avengine_external/assets/sound_library_v1",
+  "habitat_object_library": "/data/jzy/tmp/claude_hardbank_20260923/v7_object_variants_20261012/assets",
+  "animal_asset_root": "/data/jzy/tmp/claude_hardbank_20260923/v7_human_roster_20261004",
+  "human_colour_roots": [
+    "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/assets/wave5_colors"
+  ]
+}

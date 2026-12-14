@@ -1,0 +1,228 @@
+{
+  "format": "avengine_scene_v1",
+  "name": "hm3d_tee_living",
+  "renderer": "habitat",
+  "duration_s": 10.0,
+  "fps": 15,
+  "provenance": {
+    "showcase_plan": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/plans/W5_VIS_COV_HM_TEE_living_a02.json",
+    "showcase_sound_programme": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/W5_COV_HM_TEE_living__a1/SOUND_PROGRAM.json"
+  },
+  "camera": {
+    "eye_m": [
+      -7.9,
+      1.5993169307708741,
+      -1.3
+    ],
+    "forward": [
+      -0.8115568917426904,
+      -0.4694715627858908,
+      -0.34781009646115313
+    ],
+    "hfov_deg": 85.0
+  },
+  "house": {
+    "dataset": "hm3d",
+    "stage_glb": "/data/datasets/habitat_data/versioned_data/hm3d-1.0/hm3d/val/00800-TEEsavR23oF/TEEsavR23oF.glb",
+    "navmesh": "/data/datasets/habitat_data/scene_datasets/hm3d/val/00800-TEEsavR23oF/TEEsavR23oF.basis.navmesh"
+  },
+  "entities": [
+    {
+      "id": "resident",
+      "kind": "human",
+      "body": "v7_male_adult_14",
+      "clothing_color": "blue",
+      "asset_root": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/assets/wave5_colors/v7_male_adult_14/blue",
+      "action": "sit",
+      "position_m": [
+        -9.0,
+        -0.0006830692291259766,
+        -2.0
+      ],
+      "seat_center_m": [
+        -9.7,
+        -0.0006830692291259766,
+        -3.0
+      ],
+      "face_target_m": [
+        -8.2,
+        1.0993169307708741,
+        -0.8
+      ],
+      "phase_offset_s": 2.65,
+      "options": {
+        "turn_at_s": 3.2,
+        "turn_head_deg": 12.0,
+        "seat_raise_m": 0.04096211114135517,
+        "seated_feet_targets_m": {
+          "L": [
+            -9.381635665893555,
+            0.11117157629231045,
+            -2.6787259578704834
+          ],
+          "R": [
+            -9.635307312011719,
+            0.11261798187396921,
+            -2.639833450317383
+          ]
+        },
+        "seated_support_measurement": {
+          "actual_seat_surface_m": [
+            -9.7,
+            0.4921916127204895,
+            -3.0
+          ],
+          "actual_native_butt_y_m": 0.45622950157913433,
+          "pelvis_lift_m": 0.04096211114135517,
+          "measured_stage_foot_support_m": {
+            "L": [
+              -9.381635665893555,
+              0.006192207336425781,
+              -2.6787259578704834
+            ],
+            "R": [
+              -9.635307312011719,
+              0.007568776607513428,
+              -2.639833450317383
+            ]
+          },
+          "native_foot_bone_targets_m": {
+            "L": [
+              -9.381635665893555,
+              0.11117157629231045,
+              -2.6787259578704834
+            ],
+            "R": [
+              -9.635307312011719,
+              0.11261798187396921,
+              -2.639833450317383
+            ]
+          },
+          "method": "Actual native skin, real support surface, existing two-bone IK; source sitting head/hands unchanged"
+        }
+      }
+    },
+    {
+      "id": "parrot",
+      "kind": "animal",
+      "asset_id": "v7_ccby_pet_parrot_chris_woods_01",
+      "glb": "/data/jzy/tmp/claude_hardbank_20260923/v7_human_roster_20261004/round4/assets/parrot/runtime.glb",
+      "position_m": [
+        -9.7,
+        0.004390060901641846,
+        -1.3
+      ],
+      "anchor": "bottom_center",
+      "yaw_deg": -90.0,
+      "scale": 1.0,
+      "semantic_id": 610,
+      "object_type": "bird",
+      "color": "red",
+      "emitter_offset_m": [
+        0.00016314708624536595,
+        0.73855329719278,
+        -0.10340920928344603
+      ],
+      "options": {
+        "controllable_candidate": true
+      }
+    },
+    {
+      "id": "floor_speaker",
+      "kind": "object",
+      "asset_id": "v7_object_floorstanding_speaker_slim_column_white_20261012",
+      "glb": "/data/jzy/tmp/claude_hardbank_20260923/v7_object_variants_20261012/assets/v7_object_floorstanding_speaker_slim_column_white_20261012/source_materials_v1/143d2b4d56c74506f5f1_0f47d3977125/visual.materials_v1.glb",
+      "position_m": [
+        -10.4,
+        0.0026463866233825684,
+        -0.85
+      ],
+      "anchor": "bottom_center",
+      "yaw_deg": 0.0,
+      "scale": 1.0,
+      "semantic_id": 611,
+      "object_type": "floorstanding_speaker",
+      "color": "white",
+      "emitter_offset_m": [
+        0.12316151849141449,
+        0.5531127247913229,
+        0.0007649655050437634
+      ],
+      "options": {
+        "controllable_candidate": true
+      }
+    },
+    {
+      "id": "air_conditioner",
+      "kind": "object",
+      "asset_id": "generated_air_conditioner_portable_floor_white_research_v2",
+      "glb": "/data/jzy/tmp/claude_hardbank_20260923/v7_object_variants_20261012/assets/generated_air_conditioner_portable_floor_white_research_v2/source_materials_v1/b2a55e5d9fd26a6f13e4_0f47d3977125/visual.materials_v1.glb",
+      "position_m": [
+        -10.4,
+        0.008090347051620483,
+        -2.6
+      ],
+      "anchor": "bottom_center",
+      "yaw_deg": 90.0,
+      "scale": 1.0,
+      "semantic_id": 612,
+      "object_type": "air_conditioner",
+      "color": "white",
+      "emitter_offset_m": [
+        0,
+        0.5,
+        0
+      ],
+      "options": {
+        "controllable_candidate": true
+      }
+    },
+    {
+      "id": "off_smoke",
+      "kind": "point",
+      "position_m": [
+        -7.164683975985554,
+        1.1993169307708742,
+        -0.9848645611366658
+      ],
+      "note": "the smoke alarm"
+    }
+  ],
+  "visibility_targets": [
+    "resident"
+  ],
+  "sounds": [
+    {
+      "id": "resident_0",
+      "source_entity": "resident",
+      "file": "/data/jzy/tmp/claude_hardbank_20260923/v7_families_20261004/round5_20261004/natural_batch_ready/audio/authored_natural_speech/daily_complaint_school_lobby__role_2.wav",
+      "start_s": 0.1,
+      "duration_s": 1.84,
+      "gain": 0.32,
+      "class": "speech_playback",
+      "asset_id": "daily_complaint_school_lobby__role_2",
+      "transcript": "The classroom is too cold."
+    },
+    {
+      "id": "floor_speaker_1",
+      "source_entity": "floor_speaker",
+      "file": "/data/avengine_external/assets/sound_library_v1/speech_playback/vctk_p336_292/clip.wav",
+      "start_s": 2.99,
+      "duration_s": 1.8384375,
+      "gain": 0.32,
+      "class": "speech_playback",
+      "asset_id": "vctk_p336_292",
+      "transcript": "I just made it."
+    },
+    {
+      "id": "off_smoke_2",
+      "source_entity": "off_smoke",
+      "file": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/assets/sfx_wave5_diverse/W5_COV_HM_TEE_living__a1/off_smoke_smoke_alarm.wav",
+      "start_s": 5.8784374999999995,
+      "duration_s": 0.8,
+      "gain": 0.22,
+      "class": "smoke_alarm",
+      "asset_id": "48f6ff67"
+    }
+  ]
+}

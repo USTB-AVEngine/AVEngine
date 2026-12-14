@@ -1,0 +1,234 @@
+{
+  "format": "avengine_scene_v1",
+  "name": "mp3d_green_sofa",
+  "renderer": "habitat",
+  "duration_s": 10.0,
+  "fps": 15,
+  "provenance": {
+    "showcase_plan": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/plans/W5_VIS_COV_MP_green_a03.json",
+    "showcase_sound_programme": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/W5_COV_MP_green__a1r2/SOUND_PROGRAM.json"
+  },
+  "camera": {
+    "eye_m": [
+      -0.5,
+      1.62,
+      13.85
+    ],
+    "forward": [
+      0.0,
+      -0.20655834888741517,
+      -0.9784342842035457
+    ],
+    "hfov_deg": 85.0
+  },
+  "house": {
+    "dataset": "mp3d",
+    "stage_glb": "/data/jzy/analysis_20261030/demo_all8_20261030/derived_scenes/1LXtFkjw3qL/1LXtFkjw3qL.png-textures.glb",
+    "navmesh": "/data/datasets/habitat_data/scene_datasets/mp3d/1LXtFkjw3qL/1LXtFkjw3qL.navmesh"
+  },
+  "entities": [
+    {
+      "id": "male_1",
+      "kind": "human",
+      "body": "v7_male_adult_02",
+      "clothing_color": "yellow",
+      "asset_root": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/assets/wave5_colors/v7_male_adult_02/yellow",
+      "action": "sit",
+      "position_m": [
+        -0.7,
+        0,
+        12.4
+      ],
+      "seat_center_m": [
+        0.0,
+        0,
+        11.2
+      ],
+      "face_target_m": [
+        -0.8,
+        1.25,
+        13.9
+      ],
+      "phase_offset_s": 2.6,
+      "options": {
+        "seat_lower_m": 0.052895950950801573,
+        "seated_feet_targets_m": {},
+        "seated_support_measurement": {
+          "stage_seat_point_m": [
+            0.0,
+            0.42742031812667847,
+            11.199999809265137
+          ],
+          "source_native_butt_y_m": 0.48531626907748004,
+          "pelvis_lift_m": -0.052895950950801573,
+          "foot_support_points_m": {},
+          "native_foot_bone_to_sole_offset_m": {},
+          "method": "Original native stage downward rays and actual articulated source skin, existing two-bone foot IK; source head/hands/torso sitting mocap retained"
+        }
+      }
+    },
+    {
+      "id": "older_man",
+      "kind": "human",
+      "body": "v7_male_adult_14",
+      "clothing_color": "green",
+      "asset_root": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/assets/wave5_colors/v7_male_adult_14/green",
+      "action": "sit",
+      "position_m": [
+        -1.9,
+        0.0,
+        8.7
+      ],
+      "seat_center_m": [
+        -2.3,
+        0.0,
+        8.0
+      ],
+      "face_target_m": [
+        -1.0,
+        1.25,
+        8.0
+      ],
+      "phase_offset_s": 2.1,
+      "options": {
+        "seat_raise_m": 0.08666473951791764,
+        "seated_feet_targets_m": {},
+        "seated_support_measurement": {
+          "stage_seat_point_m": [
+            -2.299999952316284,
+            0.5613214373588562,
+            8.0
+          ],
+          "source_native_butt_y_m": 0.47965669784093856,
+          "pelvis_lift_m": 0.08666473951791764,
+          "foot_support_points_m": {},
+          "native_foot_bone_to_sole_offset_m": {},
+          "method": "Original native stage downward rays and actual articulated source skin, existing two-bone foot IK; source head/hands/torso sitting mocap retained"
+        }
+      }
+    },
+    {
+      "id": "cat",
+      "kind": "animal",
+      "asset_id": "v7_cat_british_shorthair_gray_20261012",
+      "glb": "/data/jzy/tmp/claude_hardbank_20260923/v7_animal_variants_20261012/append_20261012/sized/v7_cat_british_shorthair_gray_20261012/runtime.glb",
+      "position_m": [
+        -1.3,
+        0.4457768588066101,
+        11.5
+      ],
+      "anchor": "bottom_center",
+      "yaw_deg": -90.0,
+      "scale": 1.0,
+      "semantic_id": 641,
+      "object_type": "cat",
+      "color": "gray",
+      "emitter_offset_m": [
+        0.011531428752461433,
+        0.24649722679120642,
+        -0.19581095652572983
+      ],
+      "options": {
+        "controllable_candidate": true
+      }
+    },
+    {
+      "id": "telephone",
+      "kind": "object",
+      "asset_id": "v7_object_desk_telephone_rotary_round_base_black_20261012",
+      "glb": "/data/jzy/tmp/claude_hardbank_20260923/v7_object_variants_20261012/assets/v7_object_desk_telephone_rotary_round_base_black_20261012/source_materials_v1/35e4c891b252e3c27fde_0f47d3977125/visual.materials_v1.glb",
+      "position_m": [
+        -2.05,
+        0.42464599895477295,
+        11.6
+      ],
+      "anchor": "bottom_center",
+      "yaw_deg": 180.0,
+      "scale": 1.6,
+      "semantic_id": 642,
+      "object_type": "desk_telephone",
+      "color": "black",
+      "emitter_offset_m": [
+        0.041201683349081725,
+        0.07434895907713078,
+        0.0002356019214796929
+      ],
+      "options": {
+        "controllable_candidate": true
+      }
+    },
+    {
+      "id": "floor_speaker",
+      "kind": "object",
+      "asset_id": "v7_object_floorstanding_speaker_slim_column_wood_brown_20261012",
+      "glb": "/data/jzy/tmp/claude_hardbank_20260923/v7_object_variants_20261012/assets/v7_object_floorstanding_speaker_slim_column_wood_brown_20261012/source_materials_v1/6a9bd3a90a56a04a115a_0f47d3977125/visual.materials_v1.glb",
+      "position_m": [
+        1.3,
+        0.009331622600555419,
+        10.6
+      ],
+      "anchor": "bottom_center",
+      "yaw_deg": -119.0,
+      "scale": 1.0,
+      "semantic_id": 643,
+      "object_type": "floorstanding_speaker",
+      "color": "wood_brown",
+      "emitter_offset_m": [
+        0.16919593328133814,
+        0.5631171995711405,
+        -0.012446377040476839
+      ],
+      "options": {
+        "controllable_candidate": true
+      }
+    },
+    {
+      "id": "off_gurgle",
+      "kind": "point",
+      "position_m": [
+        -0.5,
+        1.2200000000000002,
+        14.65
+      ],
+      "note": "the water tap"
+    }
+  ],
+  "visibility_targets": [
+    "male_1",
+    "older_man"
+  ],
+  "sounds": [
+    {
+      "id": "male_1_0",
+      "source_entity": "male_1",
+      "file": "/data/avengine_external/assets/sound_library_v1/speech_playback/vctk_p271_348/clip.wav",
+      "start_s": 0.1,
+      "duration_s": 2.27575,
+      "gain": 0.32,
+      "class": "speech_playback",
+      "asset_id": "vctk_p271_348",
+      "transcript": "We have big ideas."
+    },
+    {
+      "id": "older_man_1",
+      "source_entity": "older_man",
+      "file": "/data/avengine_external/assets/sound_library_v1/speech_playback/vctk_p227_057/clip.wav",
+      "start_s": 3.42575,
+      "duration_s": 2.1673125,
+      "gain": 0.32,
+      "class": "speech_playback",
+      "asset_id": "vctk_p227_057",
+      "transcript": "So is that it, then?"
+    },
+    {
+      "id": "off_gurgle_2",
+      "source_entity": "off_gurgle",
+      "file": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/assets/sfx_wave5_diverse/W5_COV_MP_green__a1/off_gurgle_gurgling.wav",
+      "start_s": 6.6430625,
+      "duration_s": 0.8,
+      "gain": 0.22,
+      "class": "gurgling",
+      "asset_id": "cd37722a"
+    }
+  ]
+}
