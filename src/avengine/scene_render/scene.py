@@ -60,6 +60,10 @@ def validate(scene):
             raise SceneError(f"entity {e['id']}: human needs body")
         if "position_m" not in e:
             raise SceneError(f"entity {e['id']}: position_m is required")
+        if e["kind"] == "human" and e.get("action", "idle") not in ("idle", "sit", "walk"):
+            raise SceneError(f"entity {e['id']}: action must be idle, sit or walk")
+        if e["kind"] == "human" and e.get("action") == "walk" and "end_position_m" not in e:
+            raise SceneError(f"entity {e['id']}: walk needs end_position_m")
     sound_ids = [s.get("id") for s in scene.get("sounds", [])]
     if len(sound_ids) != len(set(sound_ids)) or not all(sound_ids):
         raise SceneError("every sound needs a unique id")
@@ -68,8 +72,6 @@ def validate(scene):
             raise SceneError(f"sound {s['id']}: give exactly one of source_entity or position_m")
         if s.get("source_entity") and s["source_entity"] not in ids:
             raise SceneError(f"sound {s['id']}: unknown source_entity {s['source_entity']}")
-        if s.get("source_entity") in sound_ids and s.get("source_entity") != s["id"]:
-            pass
         if not s.get("file"):
             raise SceneError(f"sound {s['id']}: file is required")
         start, dur = float(s.get("start_s", 0)), float(s.get("duration_s", 0))

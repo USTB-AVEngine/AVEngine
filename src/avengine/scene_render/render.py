@@ -61,7 +61,7 @@ def prepare(scene_path, out):
     return scene, plan, points
 
 
-def render_native(scene, plan, out, gpu=None, ue_work=None, min_free_gb=20):
+def render_native(scene, plan, out, gpu=None, gpu_uuid=None, ue_work=None):
     """Step 1: the renderer writes native/frames/NNNN.png and native/rows/NNNN.json."""
     from .common import dump
     out = Path(out).resolve(); native = out / 'native'
@@ -75,11 +75,8 @@ def render_native(scene, plan, out, gpu=None, ue_work=None, min_free_gb=20):
             return add_actor(world, spec)
         habitat_render(plan, native, path=out / 'plan.json', actor_factory=factory)
     else:
-        if gpu is None:
-            raise SystemExit('Unreal scenes need --gpu N (a card with >= 20 GB free and no heavy job from others)')
-        row = _check_gpu(gpu, min_free_gb)
         from .ue_render import render as ue_render
-        ue_render(plan, native, gpu, row['uuid'], ue_work or (out / 'ue_work'), path=out / 'plan.json')
+        ue_render(plan, native, gpu, gpu_uuid, ue_work, path=out / 'plan.json')
     dump(native / 'MODULES_LOADED.json', _modules())
 
 
@@ -118,18 +115,29 @@ def package_outputs(scene, plan, points, out, started):
     return done
 
 
-def _sandboxed_native(args, out):
-    """Habitat renders with Mesa llvmpipe. A private /dev without GPU device nodes keeps EGL
-    from picking a hardware device; the rest of the file system is read-only except OUT."""
-    env = dict(os.environ, SCENE_RENDER_CHILD='1', **CPU_GL_ENV)
+def _sandboxed_native(args, out, gpu_row=None, ue_work=None):
+    """Run step 1 in a bubblewrap sandbox: the whole file system read-only except OUT (and the
+    Unreal work directory), /tmp mapped to OUT/.tmp.
+    Habitat: no GPU device nodes at all, so EGL falls back to Mesa llvmpipe.
+    Unreal: only the assigned card's device node, so Vulkan/NVML see exactly that one GPU."""
+    env = dict(os.environ, SCENE_RENDER_CHILD='1')
     for k, v in THREAD_ENV.items():
         env.setdefault(k, v)
     env.pop('DISPLAY', None)
     tmp = out / '.tmp'; tmp.mkdir(exist_ok=True)
     cmd = ['/usr/bin/bwrap', '--die-with-parent', '--unshare-user', '--ro-bind', '/', '/', '--dev', '/dev', '--proc', '/proc',
-           '--bind', str(out), str(out), '--bind', str(tmp), '/tmp', '--chdir', str(out),
-           sys.executable, '-B', '-m', 'avengine.scene_render.render', str(out / 'scene.json'), '--out', str(out), '--stage', 'native']
-    code = subprocess.call(cmd, env=env)
+           '--bind', str(out), str(out), '--bind', str(tmp), '/tmp', '--chdir', str(out)]
+    child = [sys.executable, '-B', '-m', 'avengine.scene_render.render', str(out / 'scene.json'), '--out', str(out), '--stage', 'native']
+    if gpu_row is None:
+        env.update(CPU_GL_ENV)
+    else:
+        for dev in ('nvidiactl', f"nvidia{gpu_row['index']}", 'nvidia-uvm', 'nvidia-uvm-tools'):
+            if Path('/dev', dev).exists():
+                cmd += ['--dev-bind', '/dev/' + dev, '/dev/' + dev]
+        cmd += ['--bind', str(ue_work), str(ue_work)]
+        env['CUDA_VISIBLE_DEVICES'] = gpu_row['uuid']
+        child += ['--gpu', str(gpu_row['index']), '--gpu-uuid', gpu_row['uuid'], '--ue-work', str(ue_work)]
+    code = subprocess.call(cmd + child, env=env)
     if code:
         raise SystemExit(code)
 
@@ -141,25 +149,26 @@ def main(argv=None):
     ap.add_argument('--ue-work', help='persistent private UE project/cache directory (default OUT/ue_work)')
     ap.add_argument('--min-free-gb', type=float, default=20)
     ap.add_argument('--stage', choices=('all', 'native'), default='all', help=argparse.SUPPRESS)
+    ap.add_argument('--gpu-uuid', help=argparse.SUPPRESS)
     args = ap.parse_args(argv)
     out = Path(args.out).resolve()
     if args.stage == 'native':  # inside the sandbox / prepared child
         from .scene import load_scene, to_plan
         scene = load_scene(out / 'scene.json'); plan, _ = to_plan(scene)
-        render_native(scene, plan, out, gpu=args.gpu, ue_work=args.ue_work, min_free_gb=args.min_free_gb)
+        render_native(scene, plan, out, gpu=args.gpu, gpu_uuid=args.gpu_uuid, ue_work=args.ue_work)
         return
     started = time.monotonic()
-    scene, plan, points = prepare(args.scene, out)
-    if scene['renderer'] == 'habitat':
-        _sandboxed_native(args, out)
-    else:
+    scene = json.loads(Path(args.scene).read_text())
+    gpu_row = ue_work = None
+    if scene.get('renderer') == 'unreal':
         if args.gpu is None:
             raise SystemExit('Unreal scenes need --gpu N (a card with >= 20 GB free and no heavy job from others)')
-        os.environ['CUDA_VISIBLE_DEVICES'] = next(r['uuid'] for r in _gpu_rows() if r['index'] == args.gpu)
-        os.environ.pop('DISPLAY', None)
-        for k, v in THREAD_ENV.items():
-            os.environ.setdefault(k, v)
-        render_native(scene, plan, out, gpu=args.gpu, ue_work=args.ue_work, min_free_gb=args.min_free_gb)
+        gpu_row = _check_gpu(args.gpu, args.min_free_gb)
+    scene, plan, points = prepare(args.scene, out)
+    if gpu_row is not None:
+        ue_work = Path(args.ue_work).resolve() if args.ue_work else out / 'ue_work'
+        ue_work.mkdir(parents=True, exist_ok=True)
+    _sandboxed_native(args, out, gpu_row, ue_work)
     done = package_outputs(scene, plan, points, out, started)
     done = {k: v for k, v in done.items() if k != 'avengine_modules_loaded'}
     print(json.dumps(done, indent=2, ensure_ascii=False))

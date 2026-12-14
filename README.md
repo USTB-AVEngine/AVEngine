@@ -32,7 +32,8 @@ export PYTHONPATH=$PWD/src
 - 不要把别的 AVEngine 检出的 `src` 也放进 `PYTHONPATH`，否则导入的是别处的代码。跑测试时根目录的 `conftest.py` 会检查这一点，不对就直接报错。
 - 48g 的登录 shell 是 zsh。复制多行命令时，变量不会按空格拆开，要注意。
 - Habitat 场景在 CPU 上用 Mesa llvmpipe 软件渲染，不占 GPU。
-  - 命令会自动用 `/usr/bin/bwrap` 起一个看不到 GPU 设备节点的沙箱：除输出目录以外整个文件系统都是只读的，`/tmp` 映射到 `输出目录/.tmp`。
+  - 画面渲染这一步，命令会自动用 `/usr/bin/bwrap` 起一个看不到 GPU 设备节点的沙箱：除输出目录以外整个文件系统都是只读的，`/tmp` 映射到 `输出目录/.tmp`。
+  - 视频编码、音频、真值这些后续步骤在沙箱外做。
   - 不这样做的话，EGL 会去打开 `/dev/dri/card*`，报 `Permission denied` 或 `EGL_NOT_INITIALIZED`。
 - `ffmpeg` 和 `ffprobe` 用的是系统自带的 `/usr/bin/ffmpeg`。
 
@@ -51,19 +52,22 @@ nice -n 19 $PY -m avengine.scene_render.render examples/scenes/kujiale_0030_sofa
 - `--out` 必须是新目录，或者是空目录，已有内容的目录不会被覆盖。
 - `--ue-work` 是 Unreal 的私有工程目录和缓存目录。多次渲染指向同一个目录，就能复用缓存，第二次起会快很多。不给的话默认放在 `--out/ue_work`。
 - 程序不会往 `--out` 和 `--ue-work` 以外的地方写东西。共享的 Unreal 工程模板只读，会通过软链接和只读缓存层来用。
-- 耗时：48g 满载时（负载 150 以上），Habitat 一个场景约 TODO_HAB 分钟，Unreal 约 TODO_UE 分钟。长任务请放后台，并写日志：
+- 耗时：2026-12-14 在 48g 负载约 170（112 核）时实测，Habitat 一个场景 9–11 分钟（HM3D 例子 8.6 分钟，MP3D 例子 10.3 分钟），Unreal 约 TODO_UE 分钟。长任务请放后台，并写日志：
 
   ```bash
   nohup nice -n 19 $PY -m avengine.scene_render.render 场景.json --out 输出目录 > 日志.log 2>&1 &
   ```
 
-`examples/scenes/` 里有三个例子，都来自 11 月展示页已经渲染过的场景：
+`examples/scenes/` 里有四个例子：
 
 | 文件 | 渲染器 | 房间 | 人物 | 声源（画外） |
 |---|---|---|---|---|
 | `hm3d_tee_living.json` | habitat | HM3D 00800-TEEsavR23oF 客厅 | 1 人坐着 | 3 个（画外烟雾报警器） |
 | `mp3d_green_sofa.json` | habitat | MP3D 1LXtFkjw3qL | 2 人 | 3 个（画外水龙头） |
 | `kujiale_0030_sofa.json` | unreal | Kujiale 0030 | 2 人坐着 | 3 个（画外男声） |
+| `hm3d_standing_pair.json` | habitat | HM3D 00832-qyAac8rV8Zk | 2 人站着，开了站立校正 | 3 个（画外门铃） |
+
+前三个来自 11 月展示页已经渲染过的场景，可以和当时的成片逐字节对比。第四个演示站立校正，布局来自 11 月重渲的一张测试卡，声音是从声音库里另选的，没有可以直接对比的成片。
 
 `tools/import_showcase_scene.py` 会把展示页的 plan 和 SOUND_PROGRAM 转成场景 JSON，并且自检转回来与原样一致。`tools/compare_outputs.py` 用来比较两次输出的音频和视频。
 
@@ -97,7 +101,7 @@ nice -n 19 $PY -m avengine.scene_render.render examples/scenes/kujiale_0030_sofa
 | `renderer` | 是 | `"habitat"`（HM3D/MP3D）或 `"unreal"`（Kujiale） |
 | `duration_s` | 否 | 只能是 10 |
 | `fps` | 否 | 只能是 15（150 帧） |
-| `camera.eye_m` | 是 | 相机位置 [x, y, z]，单位米 |
+| `camera.eye_m` | 是 | 相机位置 [x, y, z]，单位米。Habitat 有两条硬性要求：相机正下方的地面要在导航网格上（水平偏差不超过 0.18 m），而且相机要高出这块地面 1.6 m（误差不超过 5 cm） |
 | `camera.forward` | 是 | 相机朝向向量，不必是单位长度，可以带俯仰（y 分量） |
 | `camera.hfov_deg` | 否 | 水平视场，默认 85；画面固定 1280×720 |
 | `house` | 是 | 见下 |
@@ -138,7 +142,7 @@ Unreal：
 | `body` | 人物模型 id，用 `tools/list_assets.py humans` 查 |
 | `clothing_color` | 衣服颜色名 |
 | `asset_root` | 只用于 Habitat：换好颜色的皮肤目录。不给时用 `skeletal_native/<body>/colors/<clothing_color>` |
-| `action` | `"sit"` 坐、`"walk"` 走（Habitat，要给 `end_position_m`），其他值都是站着的待机动作 |
+| `action` | 只能是 `"idle"`（站着待机，默认）、`"sit"`（坐）或 `"walk"`（走，只用于 Habitat，要给 `end_position_m`） |
 | `position_m` | 根位置（脚下），y 取地面高度 |
 | `face_target_m` | 人物转向面对的点（嘴朝向这个点） |
 | `yaw_deg` | 不给 `face_target_m` 时用的朝向 |
@@ -205,6 +209,7 @@ Unreal：
 | `sources/<sound id>_dry.wav` | 单个声源的干声（单声道，已经按时间排好并乘上共用增益） |
 | `sources/<sound id>_foa.wav` | 单个声源的 FOA 四声道。所有 `*_foa.wav` 相加等于 `audio_foa.wav`（浮点舍入以内） |
 | `display.mp4` | 预览：视频加双耳声，约 900 kbps |
+| `poster.png`、`sheet.jpg`、`sheet8.jpg` | 第 60 帧截图；4 帧和 8 帧的缩略拼图 |
 | `TRUTH.json` | 逐帧真值，见下 |
 | `rows.json` | 逐帧原始读回：发声点位置、人物骨骼、可见性 |
 | `native/frames/NNNN.png`、`native/rows/NNNN.json` | 渲染器的原始帧和每帧记录 |
@@ -269,6 +274,7 @@ PYTHONPATH=$PWD/src nice -n 19 $PY -m pytest -q -p no:cacheprovider tests
 | `... is not empty; choose a new output directory` | `--out` 换一个新目录 |
 | `EGL_NOT_INITIALIZED`、`/dev/dri/card* Permission denied` | 没走沙箱。要用 `python -m avengine.scene_render.render`，不要直接 import 渲染模块来跑 Habitat；检查 `/usr/bin/bwrap` 在不在 |
 | `bwrap: ... user namespace` | 机器禁止了非特权 user namespace，找管理员 |
+| `Camera eye is not 1.6 m above actual stage floor` / `Camera is outside navigable floor` / `No physical surface below ...` | Habitat 的相机要在导航网格上方，并且正好高出地面 1.6 m，按地面高度改 `camera.eye_m` 的 y |
 | `Actor outside navigable floor` / `Walking path leaves the actual source navmesh` | 站立或走路的人物不在导航网格上，挪一下 `position_m` / `end_position_m` |
 | `GPU N has only ... MiB free` / `averaged ...% utilisation` | 换一张卡，或者等一会儿 |
 | `Unreal scenes need --gpu N` | Unreal 必须指定卡号 |
@@ -279,7 +285,38 @@ PYTHONPATH=$PWD/src nice -n 19 $PY -m pytest -q -p no:cacheprovider tests
 
 ## 需要找 owner 开的权限
 
-TODO_PERMS
+2026-12-14 在 48g 上做了一次只读检查，查的是渲染要读的每一个路径：`paths_48g.json` 里的条目、三个例子引用的文件、Kujiale 房屋 recipe 里引用的文件、Unreal 工程模板的软链接和缓存层。假设学生账号既不是 jzy 本人，也不在 jzy 组里，结果如下。
+
+**现在读不到，要 owner 开：**
+
+1. **`/data/jzy` 本身是 `drwx------`。** 别的账号连进入都不行，下面所有 `/data/jzy/...` 路径都卡在这一层。
+   - 只需要「进入」（x）权限，不需要列目录（r）。
+   - 机器上已经有一个 `avengine` 组，可以考虑按组开。
+2. **Python 环境。**
+   - `/data/jzy/envs/avledger-audio-20260920-py312` 是软链接，指向 `/data/jzy/miniconda3/envs/avengine-habitat-runtime`。
+   - `/data/jzy/miniconda3` 和 `/data/jzy/miniconda3/envs` 都是 `drwx------`，也要能进入。环境目录本身是 775，进得去就能读。
+   - 另一个办法是把环境复制到共享位置。
+3. **数据和资产。** 下面这些目录本身是 775，打通第 1、2 条以后大部分能读，但有一部分文件没有「其他人可读」位：
+   - `/data/jzy/analysis_20261030/demo_all8_20261030`：人物皮肤 `skeletal_native/`、资产登记表 `evidence/`、MP3D 派生场景 `derived_scenes/`、Unreal 工程模板和展示页资产 `showcase_20261118/`
+   - `/data/jzy/tmp/claude_hardbank_20260923/v7_object_variants_20261012/assets`：Habitat 物体。**658 个文件没有其他人读权限**，例子里用到的空调、落地音箱、电话的 glb 也在其中
+   - `/data/jzy/tmp/claude_hardbank_20260923/v7_human_roster_20261004`：动物。287 个文件不可读，多数是 git 对象
+   - `/data/jzy/tmp/claude_hardbank_20260923/v7_families_20261004/round5_20261004/natural_batch_ready`：英文台词
+   - `/data/jzy/tmp/claude_hardbank_20260923/v7_kujiale_20261003`：Unreal 的二进制和只读缓存。其中 `ue_v1/ddc` 没有其他人读权限
+   - `/data/jzy/tmp/claude_hardbank_20260923/v7_pilot500_20261016/parents/p213`、`.../v7_batch1_20261003/round6_baseline_calibration_20261004/...`：Kujiale recipe 引用的文件
+   - `/data/jzy/code/AVEngine-v7-pilot500-20261016/registrations/v7_kujiale_ue_native_measurements_20261015_v2.json`：Kujiale recipe 引用的文件
+   - `/data/jzy/code/baseline-hearyouare-v7half-20261021/assets/foa_binaural_decoder_32k.npy`：双耳解码器
+4. **代码。** 学生 clone `render-slim` 分支到自己的目录即可，不需要读本检出。
+
+**已经可以用，不用开：**
+
+- `/data/avengine_external`：Habitat 运行时、magnum、SPEAR SDK、声音库、MP3D 例子。属 `avengine` 组，其他人可读。
+- `/data/datasets`：HM3D 网格和导航网格、VCTK。
+- `/data/UE_5.5`：Unreal 编辑器。
+- GPU 设备 `/dev/nvidia*` 是 `crw-rw-rw-`。
+- `/usr/bin/bwrap` 可用，内核允许非特权 user namespace。
+- 写入：输出目录和 `--ue-work` 放在学生自己的目录。`/data` 是 777，可以自己建目录。渲染不写任何共享目录。
+
+这次检查没有改任何权限。
 
 ## 许可
 

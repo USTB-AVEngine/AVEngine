@@ -90,7 +90,7 @@ def build_truth(plan,rows,audio,out,version=None,legacy=False):
         sounds.append(dict(event_id='sound_'+str(i),source_id=event['endpoint'],sound_class=event['class'],start_s=event['start_s'],
             end_s=event['end_s'],active_frames=event['active_frames'],sound_asset_id=event['sound_asset_id'],
             source_sha256=sha(event['source_path']),encoding_angular_error_max_deg=event['encoding_angular_error_max_deg'],language='English' if event['class']=='speech_playback' else 'non-speech'))
-    result=dict(schema='scene_render_truth_v1',scene_id=plan['id'],version=version,window_id='showcase_20261118_'+plan['id']+'__'+(version or 'v0_a0')+'__w00',
+    result=dict(schema='scene_render_truth_v1',scene_id=plan['id'],version=version,window_id=plan['id']+'__w00',
         camera=camera,media=dict(width=WIDTH,height=HEIGHT,fps=FPS,frame_count=N,duration_s=10,sample_rate_hz=SR,foa_format='ACN_WYZX_SN3D_camera'),
         camera_fixed=True,entities=entities,sounds=sounds,planned_quiet_interval=plan.get('planned_quiet_interval',[7,9]),
         query_time_s=plan.get('query_time_s',3.),selected_sound_event_index=plan.get('selected_event_index',0),

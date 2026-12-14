@@ -1,0 +1,142 @@
+{
+  "format": "avengine_scene_v1",
+  "name": "hm3d_standing_pair",
+  "renderer": "habitat",
+  "duration_s": 10.0,
+  "fps": 15,
+  "provenance": {
+    "note": "Two standing people with the standing-posture correction (posture_fix). Layout from a November test-card re-render; sounds chosen from the sound library. Camera moved up to 1.6 m above the floor (Habitat renderer rule).",
+    "layout_plan": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/regen11_20261124/plans/ex-TIME-01-1__v002.json"
+  },
+  "camera": {
+    "eye_m": [
+      0.2250000000000001,
+      -1.1575,
+      0.02499999999999991
+    ],
+    "forward": [
+      0.032094439314755786,
+      -0.12,
+      0.9994848407875199
+    ],
+    "hfov_deg": 85.0
+  },
+  "house": {
+    "dataset": "hm3d",
+    "stage_glb": "/data/datasets/habitat_data/scene_datasets/hm3d/val/00832-qyAac8rV8Zk/qyAac8rV8Zk.glb",
+    "navmesh": "/data/datasets/habitat_data/scene_datasets/hm3d/val/00832-qyAac8rV8Zk/qyAac8rV8Zk.basis.navmesh"
+  },
+  "entities": [
+    {
+      "id": "actor1",
+      "kind": "human",
+      "body": "v7_female_adult_15",
+      "clothing_color": "blue",
+      "asset_root": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/regen11_20261124/assets_v2/v7_female_adult_15/blue",
+      "action": "idle",
+      "position_m": [
+        -0.511594,
+        -2.756908,
+        3.275732
+      ],
+      "face_target_m": [
+        0.23155082547739425,
+        -2.756908,
+        3.9448626063588583
+      ],
+      "phase_offset_s": 0.0,
+      "options": {
+        "posture_fix": true,
+        "contact_reach_guard": true,
+        "original_yaw_deg": -132.0,
+        "target_mouth_m": [
+          -0.511594,
+          -1.206908,
+          3.275732
+        ]
+      }
+    },
+    {
+      "id": "actor2",
+      "kind": "human",
+      "body": "v7_female_adult_08",
+      "clothing_color": "yellow",
+      "asset_root": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/regen11_20261124/assets_v2/v7_female_adult_08/yellow",
+      "action": "idle",
+      "position_m": [
+        -1.538158,
+        -2.758088,
+        3.272333
+      ],
+      "face_target_m": [
+        -2.1674783910498374,
+        -2.758088,
+        2.4951870385430293
+      ],
+      "phase_offset_s": 1.47,
+      "options": {
+        "posture_fix": true,
+        "contact_reach_guard": true,
+        "original_yaw_deg": 39.0,
+        "target_mouth_m": [
+          -1.538158,
+          -1.208088,
+          3.272333
+        ],
+        "arm_clearance_world_m": {
+          "L": [
+            0.0,
+            0.0,
+            -0.07
+          ]
+        }
+      }
+    },
+    {
+      "id": "door",
+      "kind": "point",
+      "position_m": [
+        2.225,
+        -0.9575,
+        -1.475
+      ],
+      "note": "doorbell behind-left of the camera"
+    }
+  ],
+  "visibility_targets": [
+    "actor1",
+    "actor2"
+  ],
+  "sounds": [
+    {
+      "id": "actor1_line",
+      "source_entity": "actor1",
+      "file": "/data/avengine_external/assets/sound_library_v1/speech_playback/vctk_p227_057/clip.wav",
+      "start_s": 0.3,
+      "duration_s": 2.1,
+      "gain": 0.32,
+      "class": "speech_playback",
+      "asset_id": "vctk_p227_057"
+    },
+    {
+      "id": "actor2_line",
+      "source_entity": "actor2",
+      "file": "/data/avengine_external/assets/sound_library_v1/speech_playback/vctk_p271_348/clip.wav",
+      "start_s": 3.2,
+      "duration_s": 2.2,
+      "gain": 0.32,
+      "class": "speech_playback",
+      "asset_id": "vctk_p271_348"
+    },
+    {
+      "id": "doorbell",
+      "source_entity": "door",
+      "file": "/data/avengine_external/assets/sound_library_v1/doorbell/fsd50k_196379/clip.wav",
+      "start_s": 6.3,
+      "duration_s": 2.5,
+      "gain": 0.25,
+      "class": "doorbell",
+      "asset_id": "fsd50k_196379"
+    }
+  ]
+}
