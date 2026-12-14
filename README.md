@@ -32,9 +32,10 @@ export PYTHONPATH=$PWD/src
 - 不要把别的 AVEngine 检出的 `src` 也放进 `PYTHONPATH`，否则导入的是别处的代码。跑测试时根目录的 `conftest.py` 会检查这一点，不对就直接报错。
 - 48g 的登录 shell 是 zsh。复制多行命令时，变量不会按空格拆开，要注意。
 - Habitat 场景在 CPU 上用 Mesa llvmpipe 软件渲染，不占 GPU。
-  - 画面渲染这一步，命令会自动用 `/usr/bin/bwrap` 起一个看不到 GPU 设备节点的沙箱：除输出目录以外整个文件系统都是只读的，`/tmp` 映射到 `输出目录/.tmp`。
+  - 画面渲染这一步，命令会自动用 `/usr/bin/bwrap` 起一个沙箱：除输出目录（Unreal 还有 `--ue-work`）以外整个文件系统都是只读的，`/tmp` 映射到 `输出目录/.tmp`。
+  - Habitat 场景在沙箱里看不到任何 GPU 设备节点，只能用 CPU 软件渲染；Unreal 场景只看得到 `--gpu` 指定的那一张卡。Unreal 不这样隔离的话，会在每张卡上都建图形上下文，自带的检查会报 `own native UE context is on a GPU outside the task scope` 并停下。
+  - Habitat 不进沙箱的话，EGL 会去打开 `/dev/dri/card*`，报 `Permission denied` 或 `EGL_NOT_INITIALIZED`。
   - 视频编码、音频、真值这些后续步骤在沙箱外做。
-  - 不这样做的话，EGL 会去打开 `/dev/dri/card*`，报 `Permission denied` 或 `EGL_NOT_INITIALIZED`。
 - `ffmpeg` 和 `ffprobe` 用的是系统自带的 `/usr/bin/ffmpeg`。
 
 ## 一条命令
@@ -52,7 +53,7 @@ nice -n 19 $PY -m avengine.scene_render.render examples/scenes/kujiale_0030_sofa
 - `--out` 必须是新目录，或者是空目录，已有内容的目录不会被覆盖。
 - `--ue-work` 是 Unreal 的私有工程目录和缓存目录。多次渲染指向同一个目录，就能复用缓存，第二次起会快很多。不给的话默认放在 `--out/ue_work`。
 - 程序不会往 `--out` 和 `--ue-work` 以外的地方写东西。共享的 Unreal 工程模板只读，会通过软链接和只读缓存层来用。
-- 耗时：2026-12-14 在 48g 负载约 170（112 核）时实测，Habitat 一个场景 9–11 分钟（HM3D 例子 8.6 分钟，MP3D 例子 10.3 分钟），Unreal 约 TODO_UE 分钟。长任务请放后台，并写日志：
+- 耗时：2026-12-14 在 48g 负载约 170（112 核）时实测，Habitat 一个场景 9–11 分钟（HM3D 例子 8.6 分钟，MP3D 例子 10.3 分钟），Unreal 用新的 `--ue-work` 第一次启动要先编译着色器、填缓存，2026-12-14 实测光加载地图就用了约 20 分钟；之后 150 帧的采集在原展示流程里约 6 分钟。长任务请放后台，并写日志：
 
   ```bash
   nohup nice -n 19 $PY -m avengine.scene_render.render 场景.json --out 输出目录 > 日志.log 2>&1 &
@@ -208,7 +209,7 @@ Unreal：
 | `binaural.wav` | 双耳，32 kHz，24 bit，用 MIT KEMAR 解码，和 FOA 共用同一个增益 |
 | `sources/<sound id>_dry.wav` | 单个声源的干声（单声道，已经按时间排好并乘上共用增益） |
 | `sources/<sound id>_foa.wav` | 单个声源的 FOA 四声道。所有 `*_foa.wav` 相加等于 `audio_foa.wav`（浮点舍入以内） |
-| `display.mp4` | 预览：视频加双耳声，约 900 kbps |
+| `display.mp4` | 预览：视频加双耳声，约 900 kbps。x264 多线程按码率编码，机器很忙时重跑一次字节可能不同，画面差别在 50 dB PSNR 左右，看不出来；要逐字节比对请用 `video.mp4` |
 | `poster.png`、`sheet.jpg`、`sheet8.jpg` | 第 60 帧截图；4 帧和 8 帧的缩略拼图 |
 | `TRUTH.json` | 逐帧真值，见下 |
 | `rows.json` | 逐帧原始读回：发声点位置、人物骨骼、可见性 |
@@ -278,10 +279,11 @@ PYTHONPATH=$PWD/src nice -n 19 $PY -m pytest -q -p no:cacheprovider tests
 | `Actor outside navigable floor` / `Walking path leaves the actual source navmesh` | 站立或走路的人物不在导航网格上，挪一下 `position_m` / `end_position_m` |
 | `GPU N has only ... MiB free` / `averaged ...% utilisation` | 换一张卡，或者等一会儿 |
 | `Unreal scenes need --gpu N` | Unreal 必须指定卡号 |
+| `own native UE context is on a GPU outside the task scope` | Unreal 在别的卡上也建了上下文。正常用 `python -m avengine.scene_render.render` 会自动隔离；如果自己改过启动方式，要恢复成只暴露一张卡 |
 | `sound ...: need 0 <= start_s and start_s + duration_s <= 10` | 声音超出了 10 秒 |
 | `No existing v7 dry sound meets ...` | `file` 没给或文件不存在 |
 | `avengine resolves to ..., not to this checkout's src`（pytest） | `PYTHONPATH` 指到了别的检出 |
-| Unreal 一直停在 `NATIVE_WARMUP` | 第一次跑在编译着色器、填缓存，正常要几分钟；之后用同一个 `--ue-work` 会快 |
+| Unreal 很久没有出帧 | 第一次用新的 `--ue-work` 要编译着色器、填缓存，可能要 20 分钟左右；之后用同一个 `--ue-work` 会快 |
 
 ## 需要找 owner 开的权限
 
