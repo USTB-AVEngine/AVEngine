@@ -56,7 +56,7 @@ nice -n 19 $PY -m avengine.scene_render.render examples/scenes/kujiale_0030_sofa
 - `--out` 必须是新目录，或者是空目录，已有内容的目录不会被覆盖。
 - `--ue-work` 是 Unreal 的私有工程目录和缓存目录。多次渲染指向同一个目录，就能复用缓存，第二次起会快很多。不给的话默认放在 `--out/ue_work`。
 - 程序不会往 `--out` 和 `--ue-work` 以外的地方写东西。共享的 Unreal 工程模板只读，会通过软链接和只读缓存层来用。
-- 耗时：2026-12-14 在 48g 负载约 170（112 核）时实测，Habitat 一个场景 9–11 分钟（HM3D 例子 8.6 分钟，MP3D 例子 10.3 分钟），Unreal 用新的 `--ue-work` 第一次启动要先编译着色器、填缓存，2026-12-14 实测光加载地图就用了约 20 分钟；之后 150 帧的采集在原展示流程里约 6 分钟。长任务请放后台，并写日志：
+- 耗时：2026-12-14 在 48g 负载约 170（112 核）时实测，Habitat 一个场景 9–11 分钟（HM3D 例子 8.6 分钟，MP3D 例子 10.3 分钟），Unreal 用新的 `--ue-work` 第一次启动要先编译着色器、填缓存，2026-12-14 实测光加载地图就用了约 20 分钟；之后 150 帧的采集在原展示流程里约 6 分钟。2026-12-15 负载较低时用共享快照重跑：HM3D 和 MP3D 例子各约 3 分钟，Unreal 例子用新的 `--ue-work` 整段 14.8 分钟。长任务请放后台，并写日志：
 
   ```bash
   nohup nice -n 19 $PY -m avengine.scene_render.render 场景.json --out 输出目录 > 日志.log 2>&1 &
@@ -296,7 +296,7 @@ PYTHONPATH=$PWD/src nice -n 19 $PY -m pytest -q -p no:cacheprovider tests
 - 里面有：
   - `env/`、`conda-env/`：Python 环境；
   - `data/`：人物皮肤和颜色、Habitat 物体和动物、MP3D 派生场景、英文台词和声音登记表、双耳解码器、Unreal 工程模板和它用到的内容、插件、只读缓存，以及 Kujiale 的 house recipe 和它引用的文件。
-- `paths_48g.json` 和 `examples/scenes/*.json` 里的路径都已经指向这个目录。快照里有些记录文件（登记表、审计记录）在出处字段里还写着原来的路径，只作出处记录，渲染不会去读。
+- `paths_48g.json` 和 `examples/scenes/*.json` 里的路径都已经指向这个目录，快照里渲染要读的 JSON 也已改成快照内的路径。快照里还有一些日志和脚本写着原来的路径，渲染不会读它们。
 - 其余要读的东西本来就是公开可读的：`/data/avengine_external` 下的 Habitat 运行时、magnum、SPEAR SDK、声音库和 MP3D 例子，`/data/datasets` 下的 HM3D 和 VCTK，`/data/UE_5.5` 的 Unreal 编辑器。
 - 写入只发生在你自己的 `--out` 和 `--ue-work` 目录里。
 - GPU 设备 `/dev/nvidia*` 所有账号都能用；`/usr/bin/bwrap` 可用，内核允许非特权 user namespace。
