@@ -1,7 +1,7 @@
 """跑测试的时候用的必须是本检出的库,不是别的检出的。
 
-2026-09-04:在 /data/jzy/tmp/wt-qa-v3-questionform 里跑 pytest,avengine 解析到的是
-/data/jzy/code/AVEngine-lead-a/src/avengine——主检出那一份。我们同时开五个 worktree,
+2026-09-04:在一个 worktree 里跑 pytest,avengine 解析到的是
+另一个检出的 src/avengine——主检出那一份。我们同时开五个 worktree,
 所以其中四个对 src/avengine 的改动本地测不到,而**测试是绿的**,因为它测的是别处。
 
 那一天三个会话报出三个不同的 tests/unit 数字(38 failed / 0 / 0),花了两轮才归因。
@@ -45,7 +45,7 @@ def test_this_checkouts_src_is_first_on_the_path():
 def test_the_guard_refuses_a_library_from_somewhere_else(monkeypatch):
     """反例:守卫必须真的会拦,否则它只是装饰。"""
     fake = SimpleNamespace(
-        __file__="/data/jzy/code/AVEngine-lead-a/src/avengine/__init__.py")
+        __file__="/data/elsewhere/code/AVEngine-lead-a/src/avengine/__init__.py")
     monkeypatch.setitem(sys.modules, "avengine", fake)
     with pytest.raises(RuntimeError, match="not to this checkout"):
         ROOT_CONFTEST.pytest_configure(None)

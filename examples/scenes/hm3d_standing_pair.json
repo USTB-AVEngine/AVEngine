@@ -6,7 +6,7 @@
   "fps": 15,
   "provenance": {
     "note": "Two standing people with the standing-posture correction (posture_fix). Layout from a November test-card re-render; sounds chosen from the sound library. Camera moved up to 1.6 m above the floor (Habitat renderer rule).",
-    "layout_plan": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/regen11_20261124/plans/ex-TIME-01-1__v002.json"
+    "layout_plan": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/showcase_20261118/regen11_20261124/plans/ex-TIME-01-1__v002.json"
   },
   "camera": {
     "eye_m": [
@@ -32,7 +32,7 @@
       "kind": "human",
       "body": "v7_female_adult_15",
       "clothing_color": "blue",
-      "asset_root": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/regen11_20261124/assets_v2/v7_female_adult_15/blue",
+      "asset_root": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/showcase_20261118/regen11_20261124/assets_v2/v7_female_adult_15/blue",
       "action": "idle",
       "position_m": [
         -0.511594,
@@ -61,7 +61,7 @@
       "kind": "human",
       "body": "v7_female_adult_08",
       "clothing_color": "yellow",
-      "asset_root": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/regen11_20261124/assets_v2/v7_female_adult_08/yellow",
+      "asset_root": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/showcase_20261118/regen11_20261124/assets_v2/v7_female_adult_08/yellow",
       "action": "idle",
       "position_m": [
         -1.538158,

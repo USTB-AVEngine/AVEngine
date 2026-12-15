@@ -5,8 +5,8 @@
   "duration_s": 10.0,
   "fps": 15,
   "provenance": {
-    "showcase_plan": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/plans/W5_VIS_COV_HM_TEE_living_a02.json",
-    "showcase_sound_programme": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/W5_COV_HM_TEE_living__a1/SOUND_PROGRAM.json"
+    "showcase_plan": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/showcase_20261118/plans/W5_VIS_COV_HM_TEE_living_a02.json",
+    "showcase_sound_programme": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/showcase_20261118/W5_COV_HM_TEE_living__a1/SOUND_PROGRAM.json"
   },
   "camera": {
     "eye_m": [
@@ -32,7 +32,7 @@
       "kind": "human",
       "body": "v7_male_adult_14",
       "clothing_color": "blue",
-      "asset_root": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/assets/wave5_colors/v7_male_adult_14/blue",
+      "asset_root": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/showcase_20261118/assets/wave5_colors/v7_male_adult_14/blue",
       "action": "sit",
       "position_m": [
         -9.0,
@@ -106,7 +106,7 @@
       "id": "parrot",
       "kind": "animal",
       "asset_id": "v7_ccby_pet_parrot_chris_woods_01",
-      "glb": "/data/jzy/tmp/claude_hardbank_20260923/v7_human_roster_20261004/round4/assets/parrot/runtime.glb",
+      "glb": "/data/avengine_external/render-slim-data-20261214/data/hardbank/v7_human_roster_20261004/round4/assets/parrot/runtime.glb",
       "position_m": [
         -9.7,
         0.004390060901641846,
@@ -131,7 +131,7 @@
       "id": "floor_speaker",
       "kind": "object",
       "asset_id": "v7_object_floorstanding_speaker_slim_column_white_20261012",
-      "glb": "/data/jzy/tmp/claude_hardbank_20260923/v7_object_variants_20261012/assets/v7_object_floorstanding_speaker_slim_column_white_20261012/source_materials_v1/143d2b4d56c74506f5f1_0f47d3977125/visual.materials_v1.glb",
+      "glb": "/data/avengine_external/render-slim-data-20261214/data/hardbank/v7_object_variants_20261012/assets/v7_object_floorstanding_speaker_slim_column_white_20261012/source_materials_v1/143d2b4d56c74506f5f1_0f47d3977125/visual.materials_v1.glb",
       "position_m": [
         -10.4,
         0.0026463866233825684,
@@ -156,7 +156,7 @@
       "id": "air_conditioner",
       "kind": "object",
       "asset_id": "generated_air_conditioner_portable_floor_white_research_v2",
-      "glb": "/data/jzy/tmp/claude_hardbank_20260923/v7_object_variants_20261012/assets/generated_air_conditioner_portable_floor_white_research_v2/source_materials_v1/b2a55e5d9fd26a6f13e4_0f47d3977125/visual.materials_v1.glb",
+      "glb": "/data/avengine_external/render-slim-data-20261214/data/hardbank/v7_object_variants_20261012/assets/generated_air_conditioner_portable_floor_white_research_v2/source_materials_v1/b2a55e5d9fd26a6f13e4_0f47d3977125/visual.materials_v1.glb",
       "position_m": [
         -10.4,
         0.008090347051620483,
@@ -195,7 +195,7 @@
     {
       "id": "resident_0",
       "source_entity": "resident",
-      "file": "/data/jzy/tmp/claude_hardbank_20260923/v7_families_20261004/round5_20261004/natural_batch_ready/audio/authored_natural_speech/daily_complaint_school_lobby__role_2.wav",
+      "file": "/data/avengine_external/render-slim-data-20261214/data/hardbank/v7_families_20261004/round5_20261004/natural_batch_ready/audio/authored_natural_speech/daily_complaint_school_lobby__role_2.wav",
       "start_s": 0.1,
       "duration_s": 1.84,
       "gain": 0.32,
@@ -217,7 +217,7 @@
     {
       "id": "off_smoke_2",
       "source_entity": "off_smoke",
-      "file": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/assets/sfx_wave5_diverse/W5_COV_HM_TEE_living__a1/off_smoke_smoke_alarm.wav",
+      "file": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/showcase_20261118/assets/sfx_wave5_diverse/W5_COV_HM_TEE_living__a1/off_smoke_smoke_alarm.wav",
       "start_s": 5.8784374999999995,
       "duration_s": 0.8,
       "gain": 0.22,

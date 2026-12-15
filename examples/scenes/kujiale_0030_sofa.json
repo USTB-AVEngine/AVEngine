@@ -5,8 +5,8 @@
   "duration_s": 10.0,
   "fps": 15,
   "provenance": {
-    "showcase_plan": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/plans/W5_VIS_COV_KJ_0030_a02.json",
-    "showcase_sound_programme": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/W5_COV_KJ_0030__a2r3/SOUND_PROGRAM.json"
+    "showcase_plan": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/showcase_20261118/plans/W5_VIS_COV_KJ_0030_a02.json",
+    "showcase_sound_programme": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/showcase_20261118/W5_COV_KJ_0030__a2r3/SOUND_PROGRAM.json"
   },
   "camera": {
     "eye_m": [
@@ -24,7 +24,7 @@
   "house": {
     "dataset": "kujiale",
     "house_id": "kujiale_0030",
-    "recipe": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/wave5_control_20261119/recipe_kujiale_0030_v2.json",
+    "recipe": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/showcase_20261118/wave5_control_20261119/recipe_kujiale_0030_v2.json",
     "unreal_options": {
       "daytime_window_boards": [
         {
@@ -42,7 +42,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               6.952000141143799,
@@ -75,7 +75,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               6.952099800109863,
@@ -108,7 +108,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               6.960999965667725,
@@ -141,7 +141,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               7.003699779510498,
@@ -174,7 +174,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               7.006100177764893,
@@ -207,7 +207,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               6.986000061035156,
@@ -240,7 +240,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               6.982999801635742,
@@ -273,7 +273,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               6.98390007019043,
@@ -306,7 +306,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               6.99399995803833,
@@ -339,7 +339,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               -4.199699878692627,
@@ -372,7 +372,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               -4.199699878692627,
@@ -405,7 +405,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               -0.7117999792098999,
@@ -438,7 +438,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               -0.7117999792098999,
@@ -471,7 +471,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               -0.6816999912261963,
@@ -504,7 +504,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               -0.1128000020980835,
@@ -537,7 +537,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               -0.08699999749660492,
@@ -570,7 +570,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               -0.06870000064373016,
@@ -603,7 +603,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               0.48820000886917114,
@@ -636,7 +636,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               0.5141000151634216,
@@ -669,7 +669,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               0.5322999954223633,
@@ -702,7 +702,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               1.0953999757766724,
@@ -735,7 +735,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               -0.7067999839782715,
@@ -768,7 +768,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               -0.6747999787330627,
@@ -801,7 +801,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               1.1022000312805176,
@@ -834,7 +834,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               -0.6747999787330627,
@@ -867,7 +867,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               -0.05979999899864197,
@@ -900,7 +900,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               0.5411999821662903,
@@ -933,7 +933,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               1.1022000312805176,
@@ -966,7 +966,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               -0.09279999881982803,
@@ -999,7 +999,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               -0.055799998342990875,
@@ -1032,7 +1032,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               0.5081999897956848,
@@ -1065,7 +1065,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               0.545199990272522,
@@ -1098,7 +1098,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               3.703200101852417,
@@ -1131,7 +1131,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               4.435699939727783,
@@ -1164,7 +1164,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               6.9019999504089355,
@@ -1197,7 +1197,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               6.906000137329102,
@@ -1230,7 +1230,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               6.938000202178955,
@@ -1263,7 +1263,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               6.943999767303467,
@@ -1296,7 +1296,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               6.951099872589111,
@@ -1329,7 +1329,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               6.909900188446045,
@@ -1362,7 +1362,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               6.931000232696533,
@@ -1395,7 +1395,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               6.906000137329102,
@@ -1428,7 +1428,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               6.915900230407715,
@@ -1461,7 +1461,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               6.918000221252441,
@@ -1494,7 +1494,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               6.909999847412109,
@@ -1527,7 +1527,7 @@
             0.0
           ],
           "brightness": 256.0,
-          "texture_path": "/data/jzy/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
+          "texture_path": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/daytime_sbe_20261031/evidence/procedural_day_sky.png",
           "source_glazing": {
             "low": [
               6.915999889373779,
@@ -1864,7 +1864,7 @@
     {
       "id": "resident_0",
       "source_entity": "resident",
-      "file": "/data/jzy/tmp/claude_hardbank_20260923/v7_families_20261004/round5_20261004/natural_batch_ready/audio/authored_natural_speech/daily_kitchen_instruction_garden_gate__role_1.wav",
+      "file": "/data/avengine_external/render-slim-data-20261214/data/hardbank/v7_families_20261004/round5_20261004/natural_batch_ready/audio/authored_natural_speech/daily_kitchen_instruction_garden_gate__role_1.wav",
       "start_s": 0.35,
       "duration_s": 2.76,
       "gain": 0.32,
@@ -1875,7 +1875,7 @@
     {
       "id": "visitor_1",
       "source_entity": "visitor",
-      "file": "/data/jzy/tmp/claude_hardbank_20260923/v7_families_20261004/round5_20261004/natural_batch_ready/audio/authored_natural_speech/daily_kitchen_instruction_breakfast_kitchen__role_2.wav",
+      "file": "/data/avengine_external/render-slim-data-20261214/data/hardbank/v7_families_20261004/round5_20261004/natural_batch_ready/audio/authored_natural_speech/daily_kitchen_instruction_breakfast_kitchen__role_2.wav",
       "start_s": 4.1,
       "duration_s": 3.04,
       "gain": 0.32,
@@ -1886,7 +1886,7 @@
     {
       "id": "offscreen_visitor_2",
       "source_entity": "offscreen_visitor",
-      "file": "/data/jzy/tmp/claude_hardbank_20260923/v7_families_20261004/round5_20261004/natural_batch_ready/audio/authored_natural_speech/daily_request_item_home_living_room__role_3.wav",
+      "file": "/data/avengine_external/render-slim-data-20261214/data/hardbank/v7_families_20261004/round5_20261004/natural_batch_ready/audio/authored_natural_speech/daily_request_item_home_living_room__role_3.wav",
       "start_s": 5.85,
       "duration_s": 2.04,
       "gain": 0.28,

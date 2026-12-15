@@ -11,8 +11,8 @@ from avengine.scene_render.config import PATHS  # noqa: E402
 
 P = Path(PATHS['asset_library_root'])
 SOUND_LIBRARY = Path(PATHS.get('sound_library_root', '/data/avengine_external/assets/sound_library_v1'))
-OBJECT_LIBRARY = Path(PATHS.get('habitat_object_library', '/data/jzy/tmp/claude_hardbank_20260923/v7_object_variants_20261012/assets'))
-ANIMAL_ROOT = Path(PATHS.get('animal_asset_root', '/data/jzy/tmp/claude_hardbank_20260923/v7_human_roster_20261004'))
+OBJECT_LIBRARY = Path(PATHS['habitat_object_library'])
+ANIMAL_ROOT = Path(PATHS['animal_asset_root'])
 COLOUR_ROOTS = [Path(p) for p in PATHS.get('human_colour_roots', [])]
 
 

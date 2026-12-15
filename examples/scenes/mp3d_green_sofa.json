@@ -5,8 +5,8 @@
   "duration_s": 10.0,
   "fps": 15,
   "provenance": {
-    "showcase_plan": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/plans/W5_VIS_COV_MP_green_a03.json",
-    "showcase_sound_programme": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/W5_COV_MP_green__a1r2/SOUND_PROGRAM.json"
+    "showcase_plan": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/showcase_20261118/plans/W5_VIS_COV_MP_green_a03.json",
+    "showcase_sound_programme": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/showcase_20261118/W5_COV_MP_green__a1r2/SOUND_PROGRAM.json"
   },
   "camera": {
     "eye_m": [
@@ -23,7 +23,7 @@
   },
   "house": {
     "dataset": "mp3d",
-    "stage_glb": "/data/jzy/analysis_20261030/demo_all8_20261030/derived_scenes/1LXtFkjw3qL/1LXtFkjw3qL.png-textures.glb",
+    "stage_glb": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/derived_scenes/1LXtFkjw3qL/1LXtFkjw3qL.png-textures.glb",
     "navmesh": "/data/datasets/habitat_data/scene_datasets/mp3d/1LXtFkjw3qL/1LXtFkjw3qL.navmesh"
   },
   "entities": [
@@ -32,7 +32,7 @@
       "kind": "human",
       "body": "v7_male_adult_02",
       "clothing_color": "yellow",
-      "asset_root": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/assets/wave5_colors/v7_male_adult_02/yellow",
+      "asset_root": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/showcase_20261118/assets/wave5_colors/v7_male_adult_02/yellow",
       "action": "sit",
       "position_m": [
         -0.7,
@@ -72,7 +72,7 @@
       "kind": "human",
       "body": "v7_male_adult_14",
       "clothing_color": "green",
-      "asset_root": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/assets/wave5_colors/v7_male_adult_14/green",
+      "asset_root": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/showcase_20261118/assets/wave5_colors/v7_male_adult_14/green",
       "action": "sit",
       "position_m": [
         -1.9,
@@ -111,7 +111,7 @@
       "id": "cat",
       "kind": "animal",
       "asset_id": "v7_cat_british_shorthair_gray_20261012",
-      "glb": "/data/jzy/tmp/claude_hardbank_20260923/v7_animal_variants_20261012/append_20261012/sized/v7_cat_british_shorthair_gray_20261012/runtime.glb",
+      "glb": "/data/avengine_external/render-slim-data-20261214/data/hardbank/v7_animal_variants_20261012/append_20261012/sized/v7_cat_british_shorthair_gray_20261012/runtime.glb",
       "position_m": [
         -1.3,
         0.4457768588066101,
@@ -136,7 +136,7 @@
       "id": "telephone",
       "kind": "object",
       "asset_id": "v7_object_desk_telephone_rotary_round_base_black_20261012",
-      "glb": "/data/jzy/tmp/claude_hardbank_20260923/v7_object_variants_20261012/assets/v7_object_desk_telephone_rotary_round_base_black_20261012/source_materials_v1/35e4c891b252e3c27fde_0f47d3977125/visual.materials_v1.glb",
+      "glb": "/data/avengine_external/render-slim-data-20261214/data/hardbank/v7_object_variants_20261012/assets/v7_object_desk_telephone_rotary_round_base_black_20261012/source_materials_v1/35e4c891b252e3c27fde_0f47d3977125/visual.materials_v1.glb",
       "position_m": [
         -2.05,
         0.42464599895477295,
@@ -161,7 +161,7 @@
       "id": "floor_speaker",
       "kind": "object",
       "asset_id": "v7_object_floorstanding_speaker_slim_column_wood_brown_20261012",
-      "glb": "/data/jzy/tmp/claude_hardbank_20260923/v7_object_variants_20261012/assets/v7_object_floorstanding_speaker_slim_column_wood_brown_20261012/source_materials_v1/6a9bd3a90a56a04a115a_0f47d3977125/visual.materials_v1.glb",
+      "glb": "/data/avengine_external/render-slim-data-20261214/data/hardbank/v7_object_variants_20261012/assets/v7_object_floorstanding_speaker_slim_column_wood_brown_20261012/source_materials_v1/6a9bd3a90a56a04a115a_0f47d3977125/visual.materials_v1.glb",
       "position_m": [
         1.3,
         0.009331622600555419,
@@ -223,7 +223,7 @@
     {
       "id": "off_gurgle_2",
       "source_entity": "off_gurgle",
-      "file": "/data/jzy/analysis_20261030/demo_all8_20261030/showcase_20261118/assets/sfx_wave5_diverse/W5_COV_MP_green__a1/off_gurgle_gurgling.wav",
+      "file": "/data/avengine_external/render-slim-data-20261214/data/analysis_20261030/demo_all8_20261030/showcase_20261118/assets/sfx_wave5_diverse/W5_COV_MP_green__a1/off_gurgle_gurgling.wav",
       "start_s": 6.6430625,
       "duration_s": 0.8,
       "gain": 0.22,

@@ -18,14 +18,17 @@
 ## 在 48g 上准备环境
 
 ```bash
-cd /data/jzy/code/AVEngine-render-slim-20261214      # 或者你自己 clone 的目录
-export PY=/data/jzy/envs/avledger-audio-20260920-py312/bin/python
+git clone -b render-slim git@github.com:USTB-AVEngine/AVEngine.git /data/<你的目录>/render-slim
+cd /data/<你的目录>/render-slim
+export PY=/data/avengine_external/render-slim-data-20261214/env/bin/python
 export PYTHONPATH=$PWD/src
 ```
 
+- 代码目录和 `--out` 都不要放在 `/tmp` 下面。渲染沙箱会把 `/tmp` 换成 `输出目录/.tmp`，放在 `/tmp` 下的代码和输出在沙箱里就看不到了。`/data` 下可以自己建目录。
+
 - `PYTHONPATH` 只要设一项，就是本检出的 `src`。Habitat 运行时、magnum、SPEAR SDK、UE 编辑器这些路径由代码从 `src/avengine/scene_render/paths_48g.json` 自己读，不要手动往 `PYTHONPATH` 里加。
 - 要换路径，就把 `paths_48g.json` 复制一份改好，再 `export SCENE_RENDER_PATHS=/你的/paths.json`，键名保持不变。
-- `$PY` 是一个软链接，实际指向 `/data/jzy/miniconda3/envs/avengine-habitat-runtime/bin/python`，里面已经装好 numpy、scipy、soundfile、quaternion、PIL、pytest。不要在这个环境里 `pip install`。
+- `$PY` 在共享快照目录 `/data/avengine_external/render-slim-data-20261214` 里：`env/` 是一个 Python 3.12 venv，底下是同目录的 `conda-env/`。numpy、scipy、soundfile、quaternion、PIL、pytest 都已经装好。这个目录只读，不能 `pip install`；要加包请自己另建 venv（`--system-site-packages` 继承它）。
 
 常见的坑：
 
@@ -262,7 +265,7 @@ $PY tools/list_assets.py speech          # 英文人声台词：文件、文本
 ## 跑测试
 
 ```bash
-cd /data/jzy/code/AVEngine-render-slim-20261214
+cd /data/<你的目录>/render-slim
 PYTHONPATH=$PWD/src nice -n 19 $PY -m pytest -q -p no:cacheprovider tests
 ```
 
@@ -287,38 +290,16 @@ PYTHONPATH=$PWD/src nice -n 19 $PY -m pytest -q -p no:cacheprovider tests
 
 ## 需要找 owner 开的权限
 
-2026-12-14 在 48g 上做了一次只读检查，查的是渲染要读的每一个路径：`paths_48g.json` 里的条目、三个例子引用的文件、Kujiale 房屋 recipe 里引用的文件、Unreal 工程模板的软链接和缓存层。假设学生账号既不是 jzy 本人，也不在 jzy 组里，结果如下。
+不需要。渲染要读的 Python 环境和数据都放在共享目录 `/data/avengine_external/render-slim-data-20261214/`，所有账号都能读。
 
-**现在读不到，要 owner 开：**
-
-1. **`/data/jzy` 本身是 `drwx------`。** 别的账号连进入都不行，下面所有 `/data/jzy/...` 路径都卡在这一层。
-   - 只需要「进入」（x）权限，不需要列目录（r）。
-   - 机器上已经有一个 `avengine` 组，可以考虑按组开。
-2. **Python 环境。**
-   - `/data/jzy/envs/avledger-audio-20260920-py312` 是软链接，指向 `/data/jzy/miniconda3/envs/avengine-habitat-runtime`。
-   - `/data/jzy/miniconda3` 和 `/data/jzy/miniconda3/envs` 都是 `drwx------`，也要能进入。环境目录本身是 775，进得去就能读。
-   - 另一个办法是把环境复制到共享位置。
-3. **数据和资产。** 下面这些目录本身是 775，打通第 1、2 条以后大部分能读，但有一部分文件没有「其他人可读」位：
-   - `/data/jzy/analysis_20261030/demo_all8_20261030`：人物皮肤 `skeletal_native/`、资产登记表 `evidence/`、MP3D 派生场景 `derived_scenes/`、Unreal 工程模板和展示页资产 `showcase_20261118/`
-   - `/data/jzy/tmp/claude_hardbank_20260923/v7_object_variants_20261012/assets`：Habitat 物体。**658 个文件没有其他人读权限**，例子里用到的空调、落地音箱、电话的 glb 也在其中
-   - `/data/jzy/tmp/claude_hardbank_20260923/v7_human_roster_20261004`：动物。287 个文件不可读，多数是 git 对象
-   - `/data/jzy/tmp/claude_hardbank_20260923/v7_families_20261004/round5_20261004/natural_batch_ready`：英文台词
-   - `/data/jzy/tmp/claude_hardbank_20260923/v7_kujiale_20261003`：Unreal 的二进制和只读缓存。其中 `ue_v1/ddc` 没有其他人读权限
-   - `/data/jzy/tmp/claude_hardbank_20260923/v7_pilot500_20261016/parents/p213`、`.../v7_batch1_20261003/round6_baseline_calibration_20261004/...`：Kujiale recipe 引用的文件
-   - `/data/jzy/code/AVEngine-v7-pilot500-20261016/registrations/v7_kujiale_ue_native_measurements_20261015_v2.json`：Kujiale recipe 引用的文件
-   - `/data/jzy/code/baseline-hearyouare-v7half-20261021/assets/foa_binaural_decoder_32k.npy`：双耳解码器
-4. **代码。** 学生 clone `render-slim` 分支到自己的目录即可，不需要读本检出。
-
-**已经可以用，不用开：**
-
-- `/data/avengine_external`：Habitat 运行时、magnum、SPEAR SDK、声音库、MP3D 例子。属 `avengine` 组，其他人可读。
-- `/data/datasets`：HM3D 网格和导航网格、VCTK。
-- `/data/UE_5.5`：Unreal 编辑器。
-- GPU 设备 `/dev/nvidia*` 是 `crw-rw-rw-`。
-- `/usr/bin/bwrap` 可用，内核允许非特权 user namespace。
-- 写入：输出目录和 `--ue-work` 放在学生自己的目录。`/data` 是 777，可以自己建目录。渲染不写任何共享目录。
-
-这次检查没有改任何权限。
+- 这是 2026-12-15 的快照，只读，不会随原数据更新。
+- 里面有：
+  - `env/`、`conda-env/`：Python 环境；
+  - `data/`：人物皮肤和颜色、Habitat 物体和动物、MP3D 派生场景、英文台词和声音登记表、双耳解码器、Unreal 工程模板和它用到的内容、插件、只读缓存，以及 Kujiale 的 house recipe 和它引用的文件。
+- `paths_48g.json` 和 `examples/scenes/*.json` 里的路径都已经指向这个目录。快照里有些记录文件（登记表、审计记录）在出处字段里还写着原来的路径，只作出处记录，渲染不会去读。
+- 其余要读的东西本来就是公开可读的：`/data/avengine_external` 下的 Habitat 运行时、magnum、SPEAR SDK、声音库和 MP3D 例子，`/data/datasets` 下的 HM3D 和 VCTK，`/data/UE_5.5` 的 Unreal 编辑器。
+- 写入只发生在你自己的 `--out` 和 `--ue-work` 目录里。
+- GPU 设备 `/dev/nvidia*` 所有账号都能用；`/usr/bin/bwrap` 可用，内核允许非特权 user namespace。
 
 ## 许可
 
