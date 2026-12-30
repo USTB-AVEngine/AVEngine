@@ -9,7 +9,7 @@
 ### 第 1 步：在能联网的 Mac / 跳板机拉取数据与模型
 
 ```bash
-git clone --single-branch --branch collab/dt-icml27-runner https://github.com/Eastforward/AVEngine.git delta-track-icml27-collab
+git clone --single-branch --branch collab/dt-icml27-runner https://github.com/USTB-AVEngine/AVEngine.git delta-track-icml27-collab
 cd delta-track-icml27-collab
 export HF_REPO_DATA=USTB-AVEngine/dt-icml27-train-pack
 bash mac_sync.sh ./staging_dt
