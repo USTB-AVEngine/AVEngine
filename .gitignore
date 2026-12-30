@@ -1,0 +1,12 @@
+data/
+shards/
+staging_dt/
+pretrained/
+wheels/
+runs/
+logs/
+results_pack*/
+PREPARED_READY.json
+__pycache__/
+*.pyc
+.DS_Store
